@@ -63,7 +63,7 @@ export function digest(summary, list, { now = new Date() } = {}) {
   const survey = summary.survey || [];
   const answers = survey.reduce((a, r) => a + r.n, 0), avg = answers ? survey.reduce((a, r) => a + r.useful * r.n, 0) / answers : null;
   const L = [];
-  L.push(`# Arsenal Pro feedback digest`, '');
+  L.push(`# Pinwraith feedback digest`, '');
   L.push(`Window: ${summary.since} to ${now.toISOString()}. Generated from the first-party feedback API (no third-party analytics).`, '');
   L.push('## Counts', '');
   L.push('| What | Count |', '|---|---|');

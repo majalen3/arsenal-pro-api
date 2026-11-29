@@ -1,7 +1,7 @@
 {
   "name": "arsenal-pro-api",
   "version": "1.0.0",
-  "description": "API for the Arsenal Pro bowling app",
+  "description": "API for the Pinwraith bowling app",
   "main": "server.js",
   "scripts": { "start": "node server.js", "test": "node --test test/*.mjs", "test:local": "node scripts/test-local.mjs" },
   "engines": { "node": ">=18" },
