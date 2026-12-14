@@ -169,7 +169,7 @@ app.get('/', (req, res) => res.json({ service: 'arsenal-pro-api', health: '/api/
 app.get('/api/health', async (req, res) => {
   let db = false;
   try { await pool.query('SELECT 1'); db = true; } catch (e) {}
-  res.status(200).json({ ok: true, db, ready: dbReady, time: new Date().toISOString() });
+  res.status(200).json({ ok: true, db, ready: dbReady, version: process.env.npm_package_version || '1.0.0', build: process.env.RENDER_GIT_COMMIT || process.env.GIT_COMMIT || null, time: new Date().toISOString() });
 });
 
 const lineOut = (r) => ({ id: r.id, ballId: r.ball_id, name: r.name, release: r.release, aim: r.aim, speed: r.speed, rev: r.rev, oil: r.oil, finish: r.finish, pattern: r.pattern, note: r.note, updatedAt: r.updated_at });
