@@ -1,5 +1,8 @@
 # Changelog
 
+## Deployment state
+Merged to main is not proof of Render deployment. Verify live build with `GET /api/health` (`version`/`build`) before claiming a change is deployed. Historical branch notes below describe their state when written.
+
 ## Unreleased — 2026-11-22 (branch feedback-funnel, NOT merged or deployed: needs the owner's merge OK and Render deploy OK)
 - Usage allow-list adds the app v83 activation funnel and three totals: `usage.on` (one per opt-in), `first.bag`, `first.ball`, `first.optimize`, `first.game` (0 or 1 per phone), `ball.added`, `app.installed`, `app.shared`. Same storage as before (summed per day/key/build; the request is not kept). No schema change.
 - `POST /api/usage` now answers `{ok, stored, keys}` with the keys it stored, so the v83 app marks only those as sent. Older apps ignore the extra field.
