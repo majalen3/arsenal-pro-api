@@ -129,3 +129,36 @@ test('older Storm layout ("15 lbs." panels): per-weight RG/diff, never a headlin
   assert.equal(r.fields.rg, undefined, 'a bare RG would be the 14 lb value with no weight attached'); assert.equal(r.fields.diff, undefined);
   assert.equal(r.fields.core.v, 'Hustle');
 });
+
+const BOWLIDEX = '<title>Storm Hy-Road Pearl | The Bowlidex</title><h1>Storm Hy-Road Pearl</h1>' +
+  '<dl><dt>Cover</dt><dd>R2S Pearl</dd><dt>Factory finish</dt><dd>1500-grit Polish</dd><dt>Color</dt><dd>Blue / Purple</dd>' +
+  '<dt>Core (15 lb)</dt><dd>Inverted Fe\u00b2 Technology</dd></dl>' +
+  '<table><thead><tr><th></th><th>R.G. / Differential / Bias</th></tr></thead><tbody>' +
+  '<tr><td>16 lb</td><td>2.520</td><td>0.058</td><td>0.000</td></tr>' +
+  '<tr><td>15 lb</td><td>2.570</td><td>0.046</td><td>0.000</td></tr>' +
+  '<tr><td>14 lb</td><td>2.580</td><td>0.037</td><td>0.000</td></tr></tbody></table>' +
+  '<p>Release date</p><p>July 16, 2013</p>';
+test('Bowlidex reference layout: per-weight table, bare Cover/Core labels, symmetry from printed zero bias', () => {
+  const r = P.parseSpecPage(BOWLIDEX);
+  assert.deepEqual(r.weights, { 16: { rg: 2.52, diff: 0.058 }, 15: { rg: 2.57, diff: 0.046 }, 14: { rg: 2.58, diff: 0.037 } });
+  assert.equal(r.fields.coverstock.v, 'R2S Pearl'); assert.equal(r.fields.coverType.v, 'Pearl');
+  assert.equal(r.fields.finish.v, '1500-grit Polish'); assert.match(r.fields.core.v, /Inverted Fe/);
+  assert.equal(r.fields.releaseDate.v, '2013-07-16');
+  assert.equal(r.fields.symmetry.v, 'Symmetric'); assert.equal(r.fields.symmetry.derived, true);
+  assert.equal(r.fields.rg, undefined, 'table values stay per-weight, never a headline');
+});
+test('storm-site search also finds maker archive pages (retired balls), SKU segment is not part of the name', () => {
+  const html = '<a href="/storm-hy-road-bowling-ball">x</a>' +
+    '<a href="/products/featured/bowling-balls-archive/bbmtyo-hy-road-x">y</a>' +
+    '<a href="https://www.stormbowling.com/products/featured/bowling-balls-archive/bbmtyp-hy-road-pearl">z</a>';
+  const storm = F.BRANDS.find((b) => b.key === 'storm');
+  const s = F.searchCands(storm, 'Hy-Road Pearl', html);
+  assert.equal(s[0].score, 1); assert.equal(s[0].label, 'hy road pearl');
+  assert.equal(s[0].url, 'https://www.stormbowling.com/products/featured/bowling-balls-archive/bbmtyp-hy-road-pearl');
+  const x = F.searchCands(storm, 'Hy-Road X', html);
+  assert.equal(x[0].score, 1); assert.match(x[0].url, /bowling-balls-archive\/bbmtyo-hy-road-x$/);
+});
+test('Bowlidex is a chain-only host: blocked without the opt-in, allowed with it', () => {
+  assert.equal(F.checkUrl('https://bowlidex.com/balls/storm/hy-road-pearl').ok, false);
+  assert.equal(F.checkUrl('https://bowlidex.com/balls/storm/hy-road-pearl', F.CHAIN_HOSTS).ok, true);
+});
