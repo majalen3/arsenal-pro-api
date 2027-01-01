@@ -426,7 +426,7 @@ FB.mount(app, { pool, wrap, hit, limited, bad, body, secret: () => PEPPER || 'ar
 // ---- ball spec lookup on the maker's own site (allowlisted hosts only; see lib/specfetch.js). Proposal only: the app
 // shows every field with its source and the user confirms before anything is saved. Missing fields are simply absent.
 // Cache key version: bumped with the t123u search fallback so misses saved by the old lookup are not served again.
-const CK = 'v4:';   // v4: chain also runs when discovery returns candidates; Bowlidex secondary; archive-page discovery
+const CK = 'v5:';   // v5: PR #17 lookup solve (budget reserve, sourced fallback rows, Radical parsing); v4 bodies predate it and must not be served
 const LOOKUP_TTL = { found: 30 * 86400e3, other: 86400e3 };
 async function cacheGet(key) {
   if (!dbReady) return null;
