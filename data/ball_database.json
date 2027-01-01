@@ -1,0 +1,3721 @@
+{
+ "note": "PinWraith own ball database seed. Rows from manufacturer pages / archived manufacturer pages read 2026-11-02..11 (web repo tools/catalog/maker_rows.json, identical to js/data/spec_catalog.js SPEC_ROWS) plus verified fallback rows checked 2026-12-30..2027-01-01. Every row carries sourceUrl and attribution; a field the source does not print is absent, never invented. Never bowlingballvideos, bowwwl, bowlingball.com or BowlingThisMonth.",
+ "generated": "2027-01-01",
+ "rows": [
+  {
+   "brand": "900 Global",
+   "name": "Honey Badger",
+   "fields": {
+    "coverstock": "S71 Pearl",
+    "coverType": "Pearl",
+    "finish": "1,500 Grit Polished",
+    "core": "Grapnel",
+    "symmetry": "Asymmetric",
+    "condition": "Medium"
+   },
+   "weights": {},
+   "sourceUrl": "https://web.archive.org/web/20200930193017/https://www.900global.com/honey-badger/",
+   "attribution": "Archived copy of 900 Global manufacturer page",
+   "checked": "2026-11-11",
+   "specStatus": "archive",
+   "originalUrl": "https://www.900global.com/honey-badger/",
+   "derived": [
+    "coverType",
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "900 Global",
+   "name": "Onyx Clear",
+   "fields": {
+    "coverstock": "Clear Poly",
+    "coverType": "Polyester",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric",
+    "releaseDate": "2024-10-18"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.68,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/900-global-onyx-polyester-bowling-ball",
+   "attribution": "900 Global manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "900 Global",
+   "name": "Portal",
+   "fields": {
+    "coverstock": "RB92 Solid",
+    "coverType": "Solid",
+    "finish": "Power Edge",
+    "core": "Conduit AI",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2026-10-02"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.58,
+     "diff": 0.053,
+     "intDiff": 0.021
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/900-global-portal-bowling-ball",
+   "attribution": "900 Global manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "900 Global",
+   "name": "Sublime",
+   "fields": {
+    "coverstock": "Reserve Blend 802 Hybrid",
+    "coverType": "Hybrid",
+    "finish": "Reacta Gloss",
+    "core": "Immersed Symmetric A.I.",
+    "symmetry": "Symmetric",
+    "condition": "Medium-Heavy",
+    "rg": 2.47,
+    "diff": 0.056,
+    "intDiff": 0.0
+   },
+   "weights": {},
+   "sourceUrl": "https://bowlinglife.eu/900-global-sublime-review",
+   "attribution": "bowlinglife.eu review, not the maker (the 900 Global page on stormbowling.com names the cover, core and finish but prints no RG/differential; weight not stated, a retailer lists 0.055 diff at 15 lb)",
+   "checked": "2026-11-11",
+   "specStatus": "secondary"
+  },
+  {
+   "brand": "900 Global",
+   "name": "Zen",
+   "fields": {
+    "coverstock": "S77 Response Pearl",
+    "coverType": "Pearl",
+    "finish": "1500 Polished",
+    "core": "Meditate",
+    "symmetry": "Symmetric",
+    "releaseDate": "2020-11-27"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.49,
+     "diff": 0.051
+    }
+   },
+   "sourceUrl": "https://web.archive.org/web/20220629002043/https://www.stormbowling.com/zen-bbmgzn15",
+   "attribution": "Archived copy of 900 Global manufacturer page",
+   "checked": "2026-11-11",
+   "specStatus": "archive",
+   "originalUrl": "https://www.stormbowling.com/zen-bbmgzn15",
+   "derived": [
+    "coverType",
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Butterflies",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/butterflies",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Combat Solid",
+   "fields": {
+    "coverstock": "HK22C\u00b2 - Alpha Premier Solid",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1500 Siaair Micro Pad",
+    "core": "Rampart",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2026-08-13"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.502,
+     "diff": 0.051,
+     "intDiff": 0.019
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/combat-solid",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Flaming Skull Viz-a-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/flaming-skull",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Fury Orange Red",
+   "fields": {
+    "coverstock": "PK-26 Pearl Reactive",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1000, 2000 Siaair / Crown Factory Compound",
+    "core": "Fury",
+    "releaseDate": "2026-07-16"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.524,
+     "diff": 0.038
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/fury-orange-red",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Fury Pink Ice Silver",
+   "fields": {
+    "coverstock": "PK-26 Pearl Reactive",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1000, 2000 Siaair / Crown Factory Compound",
+    "core": "Fury",
+    "releaseDate": "2026-07-16"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.524,
+     "diff": 0.038
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/fury-pink-ice-silver",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Fury Red Blue Black",
+   "fields": {
+    "coverstock": "PK-26 Hybrid Reactive",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000, 2000 Siaair / Crown Factory Compound",
+    "core": "Fury",
+    "releaseDate": "2026-07-16"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.524,
+     "diff": 0.038
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/fury-red-blue-black",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Hearts",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/hearts",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Lizard Eye",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/lizard-eye",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Paint Splatter Viz-a-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "releaseDate": "2023-07-01"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/paint-splatter",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Prism Hybrid",
+   "fields": {
+    "coverstock": "ACT Hybrid (Activator Composite Technology)",
+    "coverType": "Hybrid Reactive",
+    "finish": "500 Siaair / Crown Factory Compound",
+    "core": "Portal",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.465,
+     "diff": 0.051,
+     "intDiff": 0.018
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/retired/prism-hybrid",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Prism Solid",
+   "fields": {
+    "coverstock": "ACT Solid (Activator Composite Technology)",
+    "coverType": "Solid Reactive",
+    "finish": "360, 500, 2000 Siaair Micro Pad",
+    "core": "Portal",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.465,
+     "diff": 0.051,
+     "intDiff": 0.018
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/retired/prism-solid",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Prism Warp",
+   "fields": {
+    "coverstock": "A.C.T. 2.0 (Activator Composite Technology)",
+    "coverType": "Solid Reactive",
+    "finish": "500, 2000 Siaair Micro Pad",
+    "core": "Portal",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.465,
+     "diff": 0.051,
+     "intDiff": 0.018
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/retired/prism-warp",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Prism Warp Hybrid",
+   "fields": {
+    "coverstock": "A.C.T. 2.0 Hybrid",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000 Siaair / Crown Factory Compound",
+    "core": "Portal",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.465,
+     "diff": 0.051,
+     "intDiff": 0.018
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/retired/prism-warp-hybrid",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Purple Rhino Pro",
+   "fields": {
+    "coverstock": "Savvy Hook 4.0 Solid",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1000, 1500 Siaair / Crown Factory Compound",
+    "core": "Vintage Light Bulb",
+    "releaseDate": "2026-10-22"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.568,
+     "diff": 0.032
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/purple-rhino-pro",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Retro Flowers Viz-A-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "releaseDate": "2026-08-13"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/retro-flowers",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Rhino Blue Grey Silver",
+   "fields": {
+    "coverstock": "R-16",
+    "coverType": "Pearl Reactive",
+    "finish": "500 Siaair / Crown Factory Compound / Crown Factory Polish",
+    "core": "Light Bulb",
+    "releaseDate": "2026-04-16"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.524,
+     "diff": 0.03
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/rhino-blue-cadet-grey-silver",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Rhino Cobalt Teal Aqua Pearl",
+   "fields": {
+    "coverstock": "R-16",
+    "coverType": "Pearl Reactive",
+    "finish": "500 Siaair / Crown Factory Compound / Crown Factory Polish",
+    "core": "Light Bulb"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.524,
+     "diff": 0.03
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/retired/rhino-cobalt-aqua-teal-pearl",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Rhino Purple Black",
+   "fields": {
+    "coverstock": "R-16",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1500, 3000 Micro Pad",
+    "core": "Light Bulb"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.524,
+     "diff": 0.03
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/rhino-purple-black",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Rhino Purple Pink Berry",
+   "fields": {
+    "coverstock": "R-16",
+    "coverType": "Pearl Reactive",
+    "finish": "500 Siaair / Crown Factory Compound / Crown Factory Polish",
+    "core": "Light Bulb",
+    "releaseDate": "2026-04-16"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.524,
+     "diff": 0.03
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/rhino-purple-pink-berry",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Sea Turtle Viz-A-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "releaseDate": "2026-08-13"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/sea-turtle",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Shark",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/shark",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Smiley Face",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/smiley-face",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Stars And Stripes",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/stars-and-stripes",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Strategy Logic",
+   "fields": {
+    "coverstock": "HK22C\u00b2 - EVO Hybrid",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000, 1500, Siaair / Crown Factory Compound",
+    "core": "Dual Centric",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2026-10-22"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.509,
+     "diff": 0.047,
+     "intDiff": 0.016
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/strategy-logic",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Sunflower Viz-a-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "releaseDate": "2023-07-01"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/retired/sunflower",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Target Zone Scarlet Gold Black",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet",
+    "releaseDate": "2026-04-16"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-scarlet-gold-black",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Tie-Dye Burst Viz-a-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "releaseDate": "2023-07-01"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tie-dye-burst",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Tiger Viz-a-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tiger",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "TZone Berry Blast",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet",
+    "releaseDate": "2025-06-12"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-berry-blast",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Tzone Black Purple Silver",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet",
+    "releaseDate": "2026-04-16"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-black-purple-silver",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "TZone Caribbean Blue",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-caribbean-blue",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "TZone Frozen Bliss",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-frozen-bliss",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "TZone Night Sky",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-night-sky",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "TZone Ocean Reef",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-ocean-reef",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Tzone Peek-A-Boo Berry",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet",
+    "releaseDate": "2026-04-16"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-peek-a-boo-berry",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "TZone Scarlet Shadow",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-scarlet-shadow",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Tzone Wild Orchid",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "core": "TZone Bullet",
+    "releaseDate": "2026-04-16"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-wild-orchid",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Unicorn Viz-a-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish",
+    "releaseDate": "2023-07-01"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/unicorn",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Warning Alert",
+   "fields": {
+    "coverstock": "HK22 - Savvy Hook Hybrid",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000, 1500 Siaair / Crown Factory Compound",
+    "core": "Alert",
+    "releaseDate": "2026-08-13"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.478,
+     "diff": 0.037
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/warning-alert",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "White Poly",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/white-ball",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "World",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Crown Factory Polish"
+   },
+   "weights": {},
+   "sourceUrl": "https://brunswickbowling.com/products/balls/current/world",
+   "attribution": "Brunswick manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "DV8",
+   "name": "Intense Collision",
+   "fields": {
+    "coverstock": "HK22C\u00b2 - Havoc Pearl",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "core": "Collision",
+    "symmetry": "Asymmetric",
+    "condition": "Medium-Heavy",
+    "releaseDate": "2026-08-13"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.462,
+     "diff": 0.052,
+     "intDiff": 0.019
+    }
+   },
+   "sourceUrl": "https://dv8bowling.com/products/balls/current/intense-collision",
+   "attribution": "DV8 manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "DV8",
+   "name": "Outsider",
+   "fields": {
+    "coverstock": "HK22 - Jailbreak (F7)",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "core": "Renegade",
+    "symmetry": "Asymmetric",
+    "condition": "Medium",
+    "releaseDate": "2026-10-22"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.499,
+     "diff": 0.04,
+     "intDiff": 0.02
+    }
+   },
+   "sourceUrl": "https://dv8bowling.com/products/balls/current/outsider",
+   "attribution": "DV8 manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "DV8",
+   "name": "Smooth Criminal",
+   "fields": {
+    "coverstock": "Jailbreak (S5)",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000, 3000 Siaair Micro Pad",
+    "core": "Larceny",
+    "condition": "Medium-Light",
+    "releaseDate": "2026-10-22"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.471,
+     "diff": 0.028
+    }
+   },
+   "sourceUrl": "https://dv8bowling.com/products/balls/current/smooth-criminal",
+   "attribution": "DV8 manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Ebonite",
+   "name": "Go Time",
+   "fields": {
+    "coverstock": "HK22 - GB 13.7 Solid",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1500 Siaair Micro Pad",
+    "core": "Big Time",
+    "condition": "Medium-Heavy",
+    "releaseDate": "2026-11-19"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.508,
+     "diff": 0.054
+    }
+   },
+   "sourceUrl": "https://ebonite.com/products/go-time",
+   "attribution": "Ebonite manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Ebonite",
+   "name": "The Great One",
+   "fields": {
+    "coverstock": "HK22C\u00b2 - GB 15.1 Solid",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1000, 3000 Siaair Micro Pad",
+    "core": "Centrex Symmetrical Mass Bias",
+    "symmetry": "Symmetric",
+    "condition": "Medium-Heavy",
+    "releaseDate": "2026-09-17"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.466,
+     "diff": 0.056,
+     "intDiff": 0.027
+    }
+   },
+   "sourceUrl": "https://ebonite.com/products/the-great-one",
+   "attribution": "Ebonite manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Ebonite",
+   "name": "Turbo X Pearl",
+   "fields": {
+    "coverstock": "HK22 - GB 10.7 Pearl",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "core": "Turbo",
+    "condition": "Medium-Light",
+    "releaseDate": "2026-09-17"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.517,
+     "diff": 0.04
+    }
+   },
+   "sourceUrl": "https://ebonite.com/products/turbo-x-pearl",
+   "attribution": "Ebonite manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Arctic Blast Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-arctic-blast-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Beachball Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-beachball-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Cobalt Swirl Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-cobalt-swirl-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Curve Candy Ice",
+   "fields": {
+    "coverstock": "Epic Fire Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "2000-grit polish",
+    "core": "3 Piece Core, symmetric, low flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-curve-candy-ice-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Curve Darkness",
+   "fields": {
+    "coverstock": "Epic Fire Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "2000-grit polish",
+    "core": "3 Piece Core, symmetric, low flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-curve-darkness-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Curve Midnight Apple Gold",
+   "fields": {
+    "coverstock": "Epic Fire Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "2000-grit polish",
+    "core": "3 Piece Core, symmetric, low flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-curve-midnight-apple-gold-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Curve Polar Ice",
+   "fields": {
+    "coverstock": "Epic Fire Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "2000-grit polish",
+    "core": "3 Piece Core, symmetric, low flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-curve-polar-ice-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Deep Red Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-deep-red-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Emerald Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-emerald-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Hot Pink Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-hot-pink-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Ignite Emerald Teal Purple",
+   "fields": {
+    "coverstock": "Epic Fire Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "1500-grit polish",
+    "core": "Epic Spark Core, symmetric, medium flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.54,
+     "diff": 0.049
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-ignite-emerald-teal-purple-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Ignite Hybrid Orange Smoke",
+   "fields": {
+    "coverstock": "Epic Fire Hybrid Reactive",
+    "coverType": "Hybrid",
+    "finish": "1500-grit polish",
+    "core": "Epic Spark Core, symmetric, medium flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.54,
+     "diff": 0.049
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-ignite-hybrid-orange-smoke-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Ignite Pearl Arctic Rose",
+   "fields": {
+    "coverstock": "Epic Fire Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "1500-grit polish",
+    "core": "Epic Spark Core, symmetric, medium flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.54,
+     "diff": 0.049
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-ignite-pearl-arctic-rose-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Ignite Solid Ocean Candy Metallic",
+   "fields": {
+    "coverstock": "Epic Fire Solid Reactive",
+    "coverType": "Solid",
+    "finish": "1500-grit polish",
+    "core": "Epic Spark Core, symmetric, medium flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.54,
+     "diff": 0.049
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-ignite-solid-ocean-candy-metallic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Ignite Solid Red White Black",
+   "fields": {
+    "coverstock": "Epic Fire Solid Reactive",
+    "coverType": "Solid",
+    "finish": "1500-grit polish",
+    "core": "Epic Spark Core, symmetric, medium flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.54,
+     "diff": 0.049
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-ignite-solid-red-white-black-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Midnight Sparkle Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-midnight-sparkle-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Pin Ball Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-pin-ball-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Red Gold Midnight Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-red-gold-midnight-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Unruly Aqua Coral Graphite Urethane",
+   "fields": {
+    "coverstock": "Epic Novice Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, low flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-unruly-aqua-coral-graphite-urethane-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Unruly Bubblegum Neon Urethane",
+   "fields": {
+    "coverstock": "Epic Novice Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, low flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-unruly-bubblegum-neon-urethane-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Unruly Coral Violet Snow Urethane",
+   "fields": {
+    "coverstock": "Epic Novice Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, low flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-unruly-coral-violet-snow-urethane-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Unruly Silver Metallic Midnight Urethane",
+   "fields": {
+    "coverstock": "Epic Novice Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, low flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.epicbowling.com/product/epic-unruly-silver-metallic-midnight-urethane-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Epic",
+   "name": "Winter Wonderland Be Epic",
+   "fields": {
+    "coverstock": "Polyester (Plastic)",
+    "coverType": "Polyester",
+    "finish": "polished",
+    "core": "3 Piece Core, symmetric, minimal flare",
+    "symmetry": "Symmetric"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.epicbowling.com/product/epic-winter-wonderland-be-epic-bowling-ball/",
+   "attribution": "Epic manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Axe Black Smoke",
+   "fields": {
+    "coverstock": "Low Friction Reactive",
+    "coverType": "Pearl Reactive",
+    "finish": "Factory Polish",
+    "core": "Bullet",
+    "releaseDate": "2023-05-25"
+   },
+   "weights": {},
+   "sourceUrl": "https://hammerbowling.com/products/axe-black-smoke",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Hammer",
+   "name": "Axe Green Smoke",
+   "fields": {
+    "coverstock": "Low Friction Reactive",
+    "coverType": "Pearl Reactive",
+    "finish": "Factory Polish",
+    "core": "Bullet",
+    "releaseDate": "2025-04-17"
+   },
+   "weights": {},
+   "sourceUrl": "https://hammerbowling.com/products/axe-green-smoke",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Hammer",
+   "name": "Axe Purple Pink",
+   "fields": {
+    "coverstock": "Low Friction Reactive",
+    "coverType": "Pearl Reactive",
+    "finish": "Factory Polish",
+    "core": "Bullet",
+    "releaseDate": "2025-04-17"
+   },
+   "weights": {},
+   "sourceUrl": "https://hammerbowling.com/products/axe-purple-pink",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Hammer",
+   "name": "Axe Purple Smoke",
+   "fields": {
+    "coverstock": "Low Friction Reactive",
+    "coverType": "Pearl Reactive",
+    "finish": "Factory Polish",
+    "core": "Bullet",
+    "releaseDate": "2023-05-25"
+   },
+   "weights": {},
+   "sourceUrl": "https://hammerbowling.com/products/axe-purple-smoke",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Hammer",
+   "name": "Black Widow 3.0",
+   "fields": {
+    "coverstock": "HK22 - Aggression Solid",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1000, 2000 Siaair Micro Pad",
+    "core": "Gas Mask",
+    "symmetry": "Asymmetric",
+    "condition": "Medium-Heavy",
+    "releaseDate": "2024-01-25"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.5,
+     "diff": 0.058,
+     "intDiff": 0.016
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/black-widow-3-0",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-10",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Black Widow Spare+",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "500, 1000, 2000 Siaair / Factory Polish",
+    "core": "Gas Mask",
+    "symmetry": "Asymmetric",
+    "condition": "Light",
+    "releaseDate": "2026-09-17"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.48,
+     "diff": 0.058,
+     "intDiff": 0.013
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/black-widow-spare-plus",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Blacklist",
+   "fields": {
+    "coverstock": "HK22 - Cohesion Pearl",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "core": "Stacked LED",
+    "condition": "Medium",
+    "releaseDate": "2026-11-19"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.545,
+     "diff": 0.047
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/blacklist",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Diamond Plate Viz-a-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Factory Polish",
+    "releaseDate": "2021-11-19"
+   },
+   "weights": {},
+   "sourceUrl": "https://hammerbowling.com/products/diamond-plate-viz-a-ball",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Hammer",
+   "name": "Purple Pearl Urethane",
+   "fields": {
+    "coverstock": "Urethane Pearl",
+    "coverType": "Pearl Urethane",
+    "finish": "500, 1000, 2000 Siaair Micro Pad",
+    "core": "LED",
+    "symmetry": "Symmetric",
+    "condition": "Medium-Light",
+    "releaseDate": "2021-07-01"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.65,
+     "diff": 0.015
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/purple-pearl-urethane",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-10",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Raw Hammer Black Grey",
+   "fields": {
+    "coverstock": "Juiced Solid",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1500, 3000 Siaair Micro Pad",
+    "core": "Raw Hammer",
+    "condition": "Medium",
+    "releaseDate": "2026-05-14"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.537,
+     "diff": 0.038
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/raw-hammer-black-grey",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Raw Hammer Black Purple Teal",
+   "fields": {
+    "coverstock": "Juiced Pearl",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1000, 2000 Siaair / Factory Polish",
+    "core": "Raw Hammer",
+    "condition": "Medium-Light",
+    "releaseDate": "2024-05-16"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.537,
+     "diff": 0.038
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/raw-hammer-black-purple-teal",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Raw Hammer Blue Black Orange",
+   "fields": {
+    "coverstock": "Juiced Hybrid",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000, 2000 Siaair / Factory Compound",
+    "core": "Raw Hammer",
+    "condition": "Medium-Light",
+    "releaseDate": "2024-05-16"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.537,
+     "diff": 0.038
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/raw-hammer-blue-black-orange",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Raw Hammer Red Smoke Black",
+   "fields": {
+    "coverstock": "Juiced Hybrid",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000, 2000 Siaair / Factory Compound",
+    "core": "Raw Hammer",
+    "condition": "Medium-Light",
+    "releaseDate": "2023-05-25"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.537,
+     "diff": 0.038
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/raw-hammer-red-smoke-black",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Raw Hammer Red White Purple",
+   "fields": {
+    "coverstock": "Juiced Pearl",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1000, 2000 Siaair / Factory Polish",
+    "core": "Raw Hammer",
+    "condition": "Medium-Light",
+    "releaseDate": "2026-05-14"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.537,
+     "diff": 0.038
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/raw-hammer-red-white-purple",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Raw Hammer Smoke Blue Gold",
+   "fields": {
+    "coverstock": "Juiced Pearl",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1000, 2000 Siaair / Factory Polish",
+    "core": "Raw Hammer",
+    "condition": "Medium-Light",
+    "releaseDate": "2025-03-20"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.537,
+     "diff": 0.038
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/raw-hammer-smoke-blue-gold",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Reckoning",
+   "fields": {
+    "coverstock": "HK22C\u00b2 Solid",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1000 Siaair Micro Pad",
+    "core": "Vindicator",
+    "symmetry": "Asymmetric",
+    "condition": "Heavy",
+    "releaseDate": "2026-11-19"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.474,
+     "diff": 0.053,
+     "intDiff": 0.016
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/reckoning",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Turbine Viz-a-Ball",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Factory Polish",
+    "releaseDate": "2021-11-19"
+   },
+   "weights": {},
+   "sourceUrl": "https://hammerbowling.com/products/turbine-viz-a-ball",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Hammer",
+   "name": "Zero Mercy Hybrid",
+   "fields": {
+    "coverstock": "HK22C\u00b2 Hybrid",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "core": "Super Offset",
+    "symmetry": "Asymmetric",
+    "condition": "Medium-Heavy",
+    "releaseDate": "2026-09-17"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.524,
+     "diff": 0.053,
+     "intDiff": 0.02
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/zero-mercy-hybrid",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "Hammer",
+   "name": "Zero Mercy Tour",
+   "fields": {
+    "coverstock": "C\u00b2 Tour Edition",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1000 Siaair Micro Pad",
+    "core": "Obsession Tour",
+    "symmetry": "Asymmetric",
+    "condition": "Medium-Heavy",
+    "releaseDate": "2026-09-17"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.469,
+     "diff": 0.034,
+     "intDiff": 0.013
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/zero-mercy-tour",
+   "attribution": "Hammer manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Polyester Black Sparkle",
+   "fields": {
+    "coverType": "Polyester"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/polyester",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Polyester Blue Black Silver",
+   "fields": {
+    "coverType": "Polyester"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/polyester",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Polyester Blue Green Silver",
+   "fields": {
+    "coverType": "Polyester"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/polyester",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Polyester Pink Sky White",
+   "fields": {
+    "coverType": "Polyester"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/polyester",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Polyester Purple Royal Silver",
+   "fields": {
+    "coverType": "Polyester"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/polyester",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Polyester Red Black White",
+   "fields": {
+    "coverType": "Polyester"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/polyester",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Rise Black Silver Pearl",
+   "fields": {
+    "coverstock": "Thrust",
+    "coverType": "Pearl",
+    "finish": "2000 Abralon / Polish",
+    "core": "Launch"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/rise",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "finish"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Rise Blue Teal Pearl",
+   "fields": {
+    "coverstock": "Thrust",
+    "coverType": "Pearl",
+    "finish": "2000 Abralon / Polish",
+    "core": "Launch"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/rise",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "finish"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Rise Purple Black Solid",
+   "fields": {
+    "coverstock": "Thrust",
+    "coverType": "Solid",
+    "finish": "2000 Abralon",
+    "core": "Launch"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/rise",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "finish"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Rise Red Black Gold Pearl",
+   "fields": {
+    "coverstock": "Thrust",
+    "coverType": "Pearl",
+    "finish": "2000 Abralon / Polish",
+    "core": "Launch"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/rise",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "finish"
+   ]
+  },
+  {
+   "brand": "KR Strikeforce",
+   "name": "Rise Red Black Pearl",
+   "fields": {
+    "coverstock": "Thrust",
+    "coverType": "Pearl",
+    "finish": "2000 Abralon / Polish",
+    "core": "Launch"
+   },
+   "weights": {},
+   "sourceUrl": "https://www.krstrikeforce.com/products/rise",
+   "attribution": "KR Strikeforce manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "finish"
+   ]
+  },
+  {
+   "brand": "Motiv",
+   "name": "Ascend Black Green Teal Pearl",
+   "fields": {
+    "coverstock": "Vitality Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "5500 Grit LSP",
+    "core": "Flux\u2122 V2 Symmetric",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.59,
+     "diff": 0.023
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/entry-level/ascend-green-teal-black.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Motiv",
+   "name": "Ascend Navy Teal Yellow Pearl",
+   "fields": {
+    "coverstock": "Vitality Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "5500 Grit LSP",
+    "core": "Flux\u2122 V2 Symmetric",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.59,
+     "diff": 0.023
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/entry-level/ascend-navy-teal-yellow.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Motiv",
+   "name": "Ascend Purple Blue Pearl",
+   "fields": {
+    "coverstock": "Vitality Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "5500 Grit LSP",
+    "core": "Flux\u2122 V2 Symmetric",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.59,
+     "diff": 0.023
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/entry-level/ascend-dark-purple-purple-blue.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Motiv",
+   "name": "Ascend Red Black Tangerine Pearl",
+   "fields": {
+    "coverstock": "Vitality Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "5500 Grit LSP",
+    "core": "Flux\u2122 V2 Symmetric",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.59,
+     "diff": 0.023
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/entry-level/ascend-red-black-tangerine.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Motiv",
+   "name": "Forge Fuel",
+   "fields": {
+    "coverstock": "Leverage\u2122 MXT Solid Reactive",
+    "coverType": "Solid",
+    "finish": "1000 Grit LSS",
+    "core": "Detonator\u2122 Symmetrical",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.47,
+     "diff": 0.055
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/medium-heavy-oil/forge-fuel.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Motiv",
+   "name": "Frenzy Blue Teal Pearl",
+   "fields": {
+    "coverstock": "Vitality Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "5500 Grit LSP",
+    "core": "Excel\u2122 Symmetrical",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.55,
+     "diff": 0.03
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/entry-level/frenzy-blue-teal.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Motiv",
+   "name": "Frenzy Red Black Pearl",
+   "fields": {
+    "coverstock": "Vitality Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "5500 Grit LSP",
+    "core": "Excel\u2122 Symmetrical",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.55,
+     "diff": 0.03
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/entry-level/frenzy-red-black.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Motiv",
+   "name": "Jackal Ghost V2",
+   "fields": {
+    "coverstock": "Leverage\u2122 HFS Reactive",
+    "finish": "3000 Grit LSS",
+    "core": "Predator\u2122 V2 Asymmetric",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.47,
+     "diff": 0.054,
+     "intDiff": 0.015
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/heavy-oil/jackal-ghost-v2.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Motiv",
+   "name": "Raptor Pursuit",
+   "fields": {
+    "coverstock": "Aerial Propulsion\u2122 Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "5500 Grit LSP",
+    "core": "Affliction\u2122 V2 Symmetric",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.48,
+     "diff": 0.055
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/heavy-oil/raptor-pursuit.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Motiv",
+   "name": "Venom Shock",
+   "fields": {
+    "coverstock": "Turmoil MFS Solid Reactive",
+    "finish": "4000 Grit LSS",
+    "core": "Gear Symmetric",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.48,
+     "diff": 0.034
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/light-medium-oil/venom-shock.html",
+   "attribution": "Motiv manufacturer product page",
+   "checked": "2026-11-10",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Radical",
+   "name": "Evil Eye Pearl",
+   "fields": {
+    "coverstock": "HK22C Pearl",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1000, 1500, Siaair / Factory Compound",
+    "core": "Evil Eye Symmetric",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-08-13"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.495,
+     "diff": 0.046
+    }
+   },
+   "sourceUrl": "https://radicalbowling.com/products/balls/current/evil-eye-pearl",
+   "attribution": "Radical manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Radical",
+   "name": "Intel Recon Hybrid",
+   "fields": {
+    "coverstock": "HK22 Hybrid",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "core": "Modified Intel Symmetric",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-11-19"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.483,
+     "diff": 0.032
+    }
+   },
+   "sourceUrl": "https://radicalbowling.com/products/balls/current/intel-recon-hybrid",
+   "attribution": "Radical manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Radical",
+   "name": "Intel Tour",
+   "fields": {
+    "coverstock": "Hyper Control Solid",
+    "coverType": "Solid Reactive",
+    "finish": "500, 1500 Siaair Micro Pad",
+    "core": "Modified Intel Symmetric",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-08-13"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.483,
+     "diff": 0.032
+    }
+   },
+   "sourceUrl": "https://radicalbowling.com/products/balls/current/intel-tour",
+   "attribution": "Radical manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Radical",
+   "name": "Rack Attack Pearl",
+   "fields": {
+    "core": "Rack Attack",
+    "coverType": "Pearl",
+    "coverstock": "Rack Attack Pearl Reactive",
+    "finish": "500 Siaair / Royal Compound / Royal Shine",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "14": {
+     "diff": 0.024,
+     "rg": 2.56
+    },
+    "15": {
+     "diff": 0.024,
+     "rg": 2.542
+    },
+    "16": {
+     "diff": 0.024,
+     "rg": 2.524
+    }
+   },
+   "sourceUrl": "https://radicalbowling.nyc3.cdn.digitaloceanspaces.com/production/downloads/Ball-Info-Sheets/Rack_Attack_Pearl_Sell_Sheet_0315-19.pdf",
+   "attribution": "Radical maker sell sheet",
+   "checked": "2027-01-01",
+   "specStatus": "verified-row"
+  },
+  {
+   "brand": "Radical",
+   "name": "Rack Attack Solid",
+   "fields": {
+    "core": "Rack Attack",
+    "coverType": "Solid",
+    "coverstock": "Rack Attack Solid Reactive",
+    "finish": "500 & 4,000 Siaair Micro Pad",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.024,
+     "rg": 2.612
+    },
+    "13": {
+     "diff": 0.024,
+     "rg": 2.59
+    },
+    "14": {
+     "diff": 0.024,
+     "rg": 2.56
+    },
+    "15": {
+     "diff": 0.024,
+     "rg": 2.542
+    },
+    "16": {
+     "diff": 0.024,
+     "rg": 2.524
+    }
+   },
+   "sourceUrl": "https://123bowl.com/product_images/Radical%20-%20Rack%20Attack%20Solid%20Tech%20Sheet.pdf",
+   "attribution": "Radical maker tech sheet (via retailer-hosted copy)",
+   "checked": "2027-01-01",
+   "specStatus": "verified-row"
+  },
+  {
+   "brand": "Radical",
+   "name": "The Spy",
+   "fields": {
+    "coverstock": "Textured Polyester",
+    "coverType": "Polyester",
+    "finish": "500, 1000 Siaair / Factory Compound / Factory Polish",
+    "core": "Asymmetric (DynamiCore)",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.513,
+     "diff": 0.053,
+     "intDiff": 0.017
+    }
+   },
+   "sourceUrl": "https://radicalbowling.com/products/balls/current/the-spy",
+   "attribution": "Radical manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Radical",
+   "name": "Vexed Variant",
+   "fields": {
+    "coverstock": "HK22C+ Solid",
+    "coverType": "Solid Reactive",
+    "finish": "500, 2000 Siaair Micro Pad",
+    "core": "Vexed Variant Asymmetric",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2026-10-22"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.49,
+     "diff": 0.045,
+     "intDiff": 0.015
+    }
+   },
+   "sourceUrl": "https://radicalbowling.com/products/balls/current/vexed-variant",
+   "attribution": "Radical manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Roto Grip",
+   "name": "Attention Star",
+   "fields": {
+    "coverstock": "eTrax Plus Pearl",
+    "coverType": "Pearl",
+    "finish": "Reacta Gloss",
+    "core": "Momentous AI",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2024-02-16"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.48,
+     "diff": 0.052,
+     "intDiff": 0.017
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/roto-grip-attention-star-bowling-ball",
+   "attribution": "Roto Grip manufacturer product page",
+   "checked": "2026-11-10",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Roto Grip",
+   "name": "Cosmos",
+   "fields": {
+    "coverstock": "Clear Poly",
+    "coverType": "Polyester",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-07-17"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.68,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/roto-grip-cosmos-bowling-ball",
+   "attribution": "Roto Grip manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Roto Grip",
+   "name": "Hustle Earth",
+   "fields": {
+    "coverstock": "VTC Solid",
+    "coverType": "Solid",
+    "finish": "2000 Grit",
+    "core": "Hustle",
+    "symmetry": "Symmetric",
+    "releaseDate": "2025-05-23"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.53,
+     "diff": 0.03
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/roto-grip-hustle-bowling-ball-earth",
+   "attribution": "Roto Grip manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Roto Grip",
+   "name": "Hustle Ink",
+   "fields": {
+    "coverstock": "Thrilled Solid Reactive",
+    "coverType": "Solid",
+    "core": "Hustle",
+    "condition": "Medium-Light"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.53,
+     "diff": 0.03
+    }
+   },
+   "sourceUrl": "https://web.archive.org/web/20210819030959/https://www.stormbowling.com/hustle-ink-bbmrhi15",
+   "attribution": "Archived copy of Roto Grip manufacturer page",
+   "checked": "2026-11-11",
+   "specStatus": "archive",
+   "originalUrl": "https://www.stormbowling.com/hustle-ink-bbmrhi15",
+   "derived": [
+    "coverstock",
+    "coverType",
+    "condition"
+   ]
+  },
+  {
+   "brand": "Roto Grip",
+   "name": "Idol",
+   "fields": {
+    "coverstock": "MicroTrax-S18 Solid Reactive",
+    "coverType": "Solid",
+    "finish": "2000-Grit Polished",
+    "core": "Ikon",
+    "symmetry": "Symmetric",
+    "condition": "Medium-Heavy",
+    "releaseDate": "2018-03-09"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.49,
+     "diff": 0.052
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/products/featured/bowling-balls-archive/bbmrid-idol",
+   "attribution": "Roto Grip manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "Roto Grip",
+   "name": "Jester Clear",
+   "fields": {
+    "coverstock": "Clear Poly",
+    "coverType": "Polyester",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric",
+    "releaseDate": "2024-10-18"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/roto-grip-jester-clear-polyester-bowling-ball",
+   "attribution": "Roto Grip manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Roto Grip",
+   "name": "Perfect Gem",
+   "fields": {
+    "coverstock": "ER1 Solid",
+    "coverType": "Solid",
+    "finish": "2000 Grit",
+    "core": "Gem AI",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2026-10-02"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.49,
+     "diff": 0.055,
+     "intDiff": 0.017
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/roto-grip-perfect-gem-bowling-ball",
+   "attribution": "Roto Grip manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Roto Grip",
+   "name": "Wicked Gremlin",
+   "fields": {
+    "coverstock": "GR1 Solid",
+    "coverType": "Solid",
+    "finish": "2000 Grit",
+    "core": "Rondure MaxD",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2026-08-07"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.5,
+     "diff": 0.056,
+     "intDiff": 0.011
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/roto-grip-wicked-gremlin-bowling-ball",
+   "attribution": "Roto Grip manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "!Q Tour Edition",
+   "fields": {
+    "coverstock": "R2S Solid",
+    "coverType": "Solid",
+    "finish": "4000 Grit",
+    "core": "C3 Centripetal Control",
+    "symmetry": "Symmetric",
+    "releaseDate": "2012-07-10"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.49,
+     "diff": 0.035
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-iq-tour-edition-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ],
+   "aliases": [
+    "IQ Tour",
+    "!Q Tour"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Clear Teal",
+   "fields": {
+    "coverstock": "Clear Polyester",
+    "coverType": "Polyester",
+    "finish": "3500 Grit Polished",
+    "core": "Cube",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "12": {
+     "rg": 2.8,
+     "diff": 0.02
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-clear-storm-teal-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Equinox Hybrid",
+   "fields": {
+    "coverstock": "A2S Hybrid",
+    "coverType": "Hybrid",
+    "finish": "Power Edge",
+    "core": "Solarion AI",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2026-09-04"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.47,
+     "diff": 0.054,
+     "intDiff": 0.016
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-equinox-hybrid-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Hy-Road 40",
+   "fields": {
+    "core": "Inverted Fe2 Technology",
+    "coverType": "Pearl",
+    "coverstock": "A1S Pearl Reactive",
+    "finish": "Power Edge",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "14": {
+     "diff": 0.037,
+     "rg": 2.58
+    },
+    "15": {
+     "diff": 0.046,
+     "rg": 2.57
+    },
+    "16": {
+     "diff": 0.058,
+     "rg": 2.52
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/",
+   "attribution": "PinWraith verified catalog row (manufacturer specifications via retailer listings; not the maker)",
+   "checked": "2026-12-30",
+   "specStatus": "verified-row"
+  },
+  {
+   "brand": "Storm",
+   "name": "Hy-Road Solid",
+   "fields": {
+    "core": "Inverted Fe2 Technology",
+    "coverType": "Solid",
+    "coverstock": "R2S Solid Reactive",
+    "finish": "2000-grit Pad",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "14": {
+     "diff": 0.037,
+     "rg": 2.58
+    },
+    "15": {
+     "diff": 0.046,
+     "rg": 2.57
+    },
+    "16": {
+     "diff": 0.058,
+     "rg": 2.52
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/products/featured/bowling-balls-archive/bbmtys-hy-road-solid",
+   "attribution": "PinWraith verified catalog row (maker spec sheet via retailer listings; not the maker)",
+   "checked": "2026-12-30",
+   "specStatus": "verified-row"
+  },
+  {
+   "brand": "Storm",
+   "name": "Ice Black White Gold",
+   "fields": {
+    "coverstock": "Poly Pearl",
+    "coverType": "Polyester",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "12": {
+     "rg": 2.72,
+     "diff": 0.005
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-ice-storm-bowling-ball-black-white-gold",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Ice Ocean Blue White",
+   "fields": {
+    "coverstock": "Poly Hybrid",
+    "coverType": "Polyester",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric",
+    "releaseDate": "2024-01-19"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.68,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-ice-storm-bowling-ball-ocean-blue-white",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Ice Teal Silver Graphite",
+   "fields": {
+    "coverstock": "Poly Pearl",
+    "coverType": "Polyester",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.68,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-ice-storm-bowling-ball-teal-silver-graphite",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Ion Pro Pearl",
+   "fields": {
+    "coverstock": "NRG Pearl",
+    "coverType": "Pearl",
+    "finish": "4000 Grit",
+    "core": "Element Tour AI",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2026-11-06"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.47,
+     "diff": 0.035,
+     "intDiff": 0.013
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-ion-pro-pearl-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Lights Out",
+   "fields": {
+    "core": "Turbine",
+    "coverType": "Hybrid",
+    "coverstock": "R2S Hybrid Reactive",
+    "finish": "1500-grit Polished",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "14": {
+     "diff": 0.035,
+     "rg": 2.58
+    },
+    "15": {
+     "diff": 0.038,
+     "rg": 2.55
+    },
+    "16": {
+     "diff": 0.04,
+     "rg": 2.53
+    }
+   },
+   "sourceUrl": "https://bowl.com/approved-ball-list",
+   "attribution": "PinWraith verified catalog row (maker specs via USBC write-up and retailer spec listings; not the maker)",
+   "checked": "2026-12-30",
+   "specStatus": "verified-row"
+  },
+  {
+   "brand": "Storm",
+   "name": "Mix Black Purple Pink",
+   "fields": {
+    "coverstock": "U1S Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric",
+    "releaseDate": "2023-07-28"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.68,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-mix-bowling-ball-black-purple-pink",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Mix Lime Royal Custard",
+   "fields": {
+    "coverstock": "U1S Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric",
+    "releaseDate": "2023-07-28"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.68,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-mix-bowling-ball-lime-royal-custard",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Mix Platinum",
+   "fields": {
+    "coverstock": "U1S Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "12": {
+     "rg": 2.72,
+     "diff": 0.005
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-mix-bowling-ball-platinum",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Mix Purple Blue White",
+   "fields": {
+    "coverstock": "U1S Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric",
+    "releaseDate": "2022-08-02"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.68,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-mix-bowling-ball-purple-blue-white",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Mix Purple Jade Steel",
+   "fields": {
+    "coverstock": "U1S Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric",
+    "releaseDate": "2022-08-02"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.68,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-mix-bowling-ball-purple-jade-steel",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Mix Red White Navy",
+   "fields": {
+    "coverstock": "U1S Urethane Pearl",
+    "coverType": "Urethane",
+    "finish": "3500 Grit Polished",
+    "core": "3 Piece",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.68,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-mix-bowling-ball-red-white-navy",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Phaze 4",
+   "fields": {
+    "coverstock": "R2S Pearl Reactive",
+    "coverType": "Pearl",
+    "finish": "1500-grit Polished",
+    "core": "Velocity Symmetrical Core",
+    "symmetry": "Symmetric",
+    "releaseDate": "2022-02"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.48,
+     "diff": 0.051
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-phaze-4-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-10",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Phaze AI",
+   "fields": {
+    "coverstock": "TX-16 Pearl",
+    "coverType": "Pearl",
+    "finish": "Power Edge",
+    "core": "Velocity AI",
+    "symmetry": "Symmetric",
+    "releaseDate": "2024-10-18"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.47,
+     "diff": 0.053
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-phaze-ai-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-10",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Phaze II",
+   "fields": {
+    "coverstock": "TX-16 Solid",
+    "coverType": "Solid",
+    "finish": "3000 Grit",
+    "core": "Velocity",
+    "symmetry": "Symmetric",
+    "releaseDate": "2016-10-04"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.48,
+     "diff": 0.051
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-phaze-ii-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-10",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Phaze III",
+   "fields": {
+    "coverstock": "R3S Hybrid Reactive",
+    "coverType": "Hybrid",
+    "finish": "1500-grit Polished",
+    "core": "Velocity",
+    "symmetry": "Symmetric",
+    "releaseDate": "2019-12"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.48,
+     "diff": 0.051
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/products/featured/bowling-balls-archive/bbmtzf-phaze-iii",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Phaze V",
+   "fields": {
+    "coverstock": "R2S Pearl Reactive",
+    "coverType": "Pearl",
+    "core": "Velocity",
+    "symmetry": "Symmetric",
+    "releaseDate": "2022-10"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.48,
+     "diff": 0.051
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/products/featured/bowling-balls-archive/bbmvvv-phaze-v",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "symmetry"
+   ],
+   "aliases": [
+    "Phaze 5"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "PhysiX",
+   "fields": {
+    "coverstock": "NRG Hybrid Reactive",
+    "coverType": "Hybrid",
+    "finish": "3000-grit Abralon",
+    "core": "Atomic",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2018-10"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.48,
+     "diff": 0.053,
+     "intDiff": 0.017
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/products/featured/bowling-balls-archive/bbmtay-physix",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Summit",
+   "fields": {
+    "coverstock": "TX-23 Hybrid Reactive",
+    "coverType": "Hybrid",
+    "finish": "3000-grit Abralon",
+    "core": "Centripetal HD-A.I.",
+    "symmetry": "Symmetric",
+    "releaseDate": "2023-06"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.46,
+     "diff": 0.056
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/products/featured/bowling-balls-archive/bbmvnf-summit",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-11",
+   "specStatus": "maker",
+   "derived": [
+    "coverType",
+    "symmetry"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Tropical Surge Apple Kiwi Avocado",
+   "fields": {
+    "coverstock": "Reactor Pearl",
+    "coverType": "Pearl",
+    "finish": "Power Edge",
+    "core": "Surge Core",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-07-10"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.58,
+     "diff": 0.024
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-tropical-surge-kiwi-apple-avocado-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Tropical Surge Black Blue Pink",
+   "fields": {
+    "coverstock": "Reactor Solid Reactive",
+    "coverType": "Solid",
+    "finish": "1500-grit Polished",
+    "core": "Surge Core"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.58,
+     "diff": 0.024
+    }
+   },
+   "sourceUrl": "https://stormproducts.nyc3.cdn.digitaloceanspaces.com/product_pages/Balls/Storm/Tropical_Surge/Tropical%20Surge%20Black-Blue-Pink%20Tech%20Data%20Final.pdf",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Tropical Surge Black Cherry",
+   "fields": {
+    "coverstock": "Reactor Hybrid",
+    "coverType": "Hybrid",
+    "finish": "1500 Grit Polished",
+    "core": "Surge Core",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.58,
+     "diff": 0.024
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-tropical-surge-bowling-ball-black-cherry",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Tropical Surge Emerald Charcoal",
+   "fields": {
+    "coverstock": "Reactor Pearl",
+    "coverType": "Pearl",
+    "finish": "1500 Grit Polished",
+    "core": "Surge Core",
+    "symmetry": "Symmetric",
+    "releaseDate": "2022-04-15"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.58,
+     "diff": 0.024
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-tropical-surge-bowling-ball-emerald-charcoal",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Tropical Surge Gold Bronze Medallion",
+   "fields": {
+    "coverstock": "Reactor Pearl",
+    "coverType": "Pearl",
+    "finish": "Power Edge",
+    "core": "Surge Core",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-07-10"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.58,
+     "diff": 0.024
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-tropical-surge-gold-bronze-medallion-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Tropical Surge Teal Blue",
+   "fields": {
+    "coverstock": "Reactor Pearl",
+    "coverType": "Pearl",
+    "finish": "1500 Grit Polished",
+    "core": "Surge Core",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.58,
+     "diff": 0.024
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-tropical-surge-bowling-ball-teal-blue",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Typhoon",
+   "fields": {
+    "coverstock": "Reactor Pearl",
+    "coverType": "Pearl",
+    "finish": "Power Edge",
+    "core": "Atmos AI",
+    "symmetry": "Symmetric",
+    "releaseDate": "2025-04-18"
+   },
+   "weights": {
+    "16": {
+     "rg": 2.53,
+     "diff": 0.042
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-typhoon-bowling-ball",
+   "attribution": "Storm manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "coverType"
+   ]
+  },
+  {
+   "brand": "SWAG",
+   "name": "Dragon Cotton Candy Poly",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Polished",
+    "core": "3 Piece Core"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.swagbowling.com/product/swag-dragon-cotton-candy-poly-bowling-ball/",
+   "attribution": "SWAG manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "SWAG",
+   "name": "Dragon Midnight Poly",
+   "fields": {
+    "coverstock": "Polyester",
+    "coverType": "Polyester",
+    "finish": "Polished",
+    "core": "3 Piece Core"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.69,
+     "diff": 0.006
+    }
+   },
+   "sourceUrl": "https://www.swagbowling.com/product/swag-dragon-midnight-poly-bowling-ball/",
+   "attribution": "SWAG manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "SWAG",
+   "name": "Executioner Solid",
+   "fields": {
+    "coverstock": "Supreme Solid AP26",
+    "coverType": "Solid Reactive",
+    "finish": "3000 Abralon",
+    "core": "Executioner Asymmetric Core",
+    "symmetry": "Asymmetric",
+    "releaseDate": "2026-09-07"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.5,
+     "diff": 0.051
+    }
+   },
+   "sourceUrl": "https://www.swagbowling.com/product/swag-executioner-solid-bowling-ball/",
+   "attribution": "SWAG manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "SWAG",
+   "name": "Fusion Pearl",
+   "fields": {
+    "coverstock": "Xplode Pearl AP26",
+    "coverType": "Pearl Reactive",
+    "finish": "4000 Abralon",
+    "core": "Fusion Symmetric Core",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-08-07"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.54,
+     "diff": 0.036
+    }
+   },
+   "sourceUrl": "https://www.swagbowling.com/product/swag-fusion-pearl-bowling-ball/",
+   "attribution": "SWAG manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "SWAG",
+   "name": "Insanity Hybrid",
+   "fields": {
+    "coverstock": "Lunacy Hybrid AP26",
+    "coverType": "Hybrid Reactive",
+    "finish": "3000 Abralon",
+    "core": "Insanity Symmetric Core",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-09-07"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.52,
+     "diff": 0.034
+    }
+   },
+   "sourceUrl": "https://www.swagbowling.com/product/swag-insanity-hybrid-bowling-ball/",
+   "attribution": "SWAG manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "SWAG",
+   "name": "Insanity Pearl",
+   "fields": {
+    "coverstock": "Lunacy Pearl AP26",
+    "coverType": "Pearl Reactive",
+    "finish": "2000 Abralon",
+    "core": "Insanity Symmetric Core",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-08-07"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.52,
+     "diff": 0.034
+    }
+   },
+   "sourceUrl": "https://www.swagbowling.com/product/swag-insanity-pearl-bowling-ball/",
+   "attribution": "SWAG manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "SWAG",
+   "name": "Unknown Solid",
+   "fields": {
+    "coverstock": "Mystery Solid AP26",
+    "coverType": "Solid Reactive",
+    "finish": "3000 Abralon",
+    "core": "Watcher Symmetric Core",
+    "symmetry": "Symmetric",
+    "releaseDate": "2026-09-07"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.51,
+     "diff": 0.048
+    }
+   },
+   "sourceUrl": "https://www.swagbowling.com/product/swag-unknown-solid-bowling-ball/",
+   "attribution": "SWAG manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Track",
+   "name": "Synthesis Prime",
+   "fields": {
+    "coverstock": "Prime Response Pearl (HK22C\u00b2)",
+    "coverType": "Pearl Reactive",
+    "finish": "500, 1500, 3000 Siaair Micro Pad",
+    "core": "I-Core Gen4",
+    "symmetry": "Asymmetric",
+    "condition": "Medium",
+    "releaseDate": "2026-10-22"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.48,
+     "diff": 0.053,
+     "intDiff": 0.02
+    }
+   },
+   "sourceUrl": "https://trackbowling.com/products/synthesis-prime",
+   "attribution": "Track manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry",
+    "condition"
+   ]
+  },
+  {
+   "brand": "Track",
+   "name": "Theorem Delta",
+   "fields": {
+    "coverstock": "Super Response Hybrid (HK22)",
+    "coverType": "Hybrid Reactive",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "core": "MC\u00b2 Asym",
+    "symmetry": "Asymmetric",
+    "condition": "Medium-Heavy",
+    "releaseDate": "2026-08-13"
+   },
+   "weights": {
+    "15": {
+     "rg": 2.473,
+     "diff": 0.046,
+     "intDiff": 0.017
+    }
+   },
+   "sourceUrl": "https://trackbowling.com/products/theorem-delta",
+   "attribution": "Track manufacturer product page",
+   "checked": "2026-11-02",
+   "specStatus": "maker",
+   "derived": [
+    "symmetry",
+    "condition"
+   ]
+  }
+ ]
+}

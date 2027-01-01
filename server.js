@@ -7,6 +7,7 @@ const CH = require('./lib/specchain');
 const A = require('./lib/auth');
 const T = require('./lib/teams');
 const FB = require('./lib/feedback');
+const BDB = require('./lib/balldb');
 
 const PORT = process.env.PORT || 3000;
 const DATABASE_URL = process.env.DATABASE_URL;
@@ -60,6 +61,8 @@ async function initDb() {
         ALTER TABLE events ADD COLUMN IF NOT EXISTS src_seq BIGINT;
         -- Global cache of PUBLIC manufacturer spec pages. No device id, no user data (DECISIONS #24), so /api/me has nothing to export/delete here.
         CREATE TABLE IF NOT EXISTS spec_cache (key TEXT PRIMARY KEY, body JSONB NOT NULL, fetched_at TIMESTAMPTZ NOT NULL DEFAULT now());
+        -- PinWraith's own ball database, write-back side: balls the legal chain verified become ours permanently.
+        CREATE TABLE IF NOT EXISTS ball_specs (key TEXT PRIMARY KEY, brand TEXT NOT NULL, name TEXT NOT NULL, body JSONB NOT NULL, source TEXT, verified_at TIMESTAMPTZ NOT NULL DEFAULT now());
         -- Optional accounts (additive, 2026-10-31). An account's events live in the same events table under device_id 'u:<id>'
         -- (':' is not allowed in a device code, so the device routes can never reach an account stream).
         CREATE TABLE IF NOT EXISTS users (
@@ -426,7 +429,7 @@ FB.mount(app, { pool, wrap, hit, limited, bad, body, secret: () => PEPPER || 'ar
 // ---- ball spec lookup on the maker's own site (allowlisted hosts only; see lib/specfetch.js). Proposal only: the app
 // shows every field with its source and the user confirms before anything is saved. Missing fields are simply absent.
 // Cache key version: bumped with the t123u search fallback so misses saved by the old lookup are not served again.
-const CK = 'v4:';   // v4: chain also runs when discovery returns candidates; Bowlidex secondary; archive-page discovery
+const CK = 'v5:';   // v5: own ball database reads first (data/ball_database.json + ball_specs write-back); v4 bodies predate PR #17 and must not be served
 const LOOKUP_TTL = { found: 30 * 86400e3, other: 86400e3 };
 async function cacheGet(key) {
   if (!dbReady) return null;
@@ -437,6 +440,27 @@ async function cacheGet(key) {
 async function cachePut(key, body) {
   if (!dbReady) return;
   try { await pool.query('INSERT INTO spec_cache (key, body, fetched_at) VALUES ($1,$2,now()) ON CONFLICT (key) DO UPDATE SET body=EXCLUDED.body, fetched_at=now()', [key, body]); } catch (e) { console.error('spec_cache', e.message); }
+}
+// Own ball database first: seed rows, then balls previously verified by the chain and written back.
+// Guarded so no-DB local/test runs still work; a DB failure falls through to the chain, never blocks lookup.
+async function ownDbLookup(brandQ, name) {
+  const seed = BDB.lookupSeed(brandQ, name);
+  if (seed) return BDB.toResponse(seed, brandQ);
+  if (!dbReady) return null;
+  try {
+    const r = await pool.query('SELECT body FROM ball_specs WHERE key=$1', [BDB.keyOf(brandQ, name)]);
+    if (r.rows.length && r.rows[0].body && !BDB.isBanned(r.rows[0].body.sourceUrl)) return BDB.toResponse(r.rows[0].body, brandQ);
+  } catch (e) { console.error('ball_specs read', e.message); }
+  return null;
+}
+async function ownDbWriteBack(brandQ, name, result) {
+  if (!dbReady) return;
+  const row = BDB.rowFromChain(brandQ, name, result);
+  if (!row) return;
+  try {
+    await pool.query('INSERT INTO ball_specs (key, brand, name, body, source, verified_at) VALUES ($1,$2,$3,$4,$5,now()) ON CONFLICT (key) DO UPDATE SET body=EXCLUDED.body, source=EXCLUDED.source, verified_at=now()',
+      [BDB.keyOf(brandQ, name), row.brand, row.name, row, row.sourceUrl]);
+  } catch (e) { console.error('ball_specs write', e.message); }
 }
 async function fetchSpecPage(url, brand) {
   const r = await SF.guardedFetch(url);
@@ -479,10 +503,13 @@ app.get('/api/spec-lookup', async (req, res) => {
       if (out.status === 'found' || out.status === 'not-found' || out.status === 'usbc-only') await cachePut(key, out);
       return send(out);
     }
+    const own = await ownDbLookup(brandQ, name);
+    if (own) return send(own);
     const brand = SF.brandOf(brandQ);
     if (!brand || brand.strategy === 'unsupported') {   // no maker route: the USBC list and public references can still help (never the banned sites)
       const base = { status: 'unsupported', why: brand ? brand.why : 'No maker lookup for this brand yet. Pick from the catalog or type the specs in.', brand: brand ? brand.key : brandQ };
       const ch = await withChain(base, brandQ, name, []);
+      if (ch.status === 'found') await ownDbWriteBack(brandQ, name, ch);
       return send(ch.status === 'found' || ch.status === 'usbc-only' ? Object.assign(ch, { makerWhy: base.why }) : Object.assign(base, { chain: ch.chain }));
     }
     const qt = SF.tokens(name); if (!qt.length) return bad(res, 'name has no searchable words');
@@ -505,6 +532,7 @@ app.get('/api/spec-lookup', async (req, res) => {
     // an ambiguous candidate is a different ball and its archived copy must never lend numbers.
     const makerUrls = cands.length && (cands[0].template || out.status !== 'candidates') ? [cands[0].url] : [];
     out = await withChain(out, brandQ, name, makerUrls);
+    if (out.status === 'found') await ownDbWriteBack(brandQ, name, out);
     if (out.status === 'found' || out.status === 'not-found' || out.status === 'candidates' || out.status === 'usbc-only') await cachePut(key, out);
     return send(out);
   } catch (e) { console.error('spec-lookup', e.message); return res.status(502).json({ status: 'error', error: 'lookup failed', why: e.code === 'TOO_LARGE' ? 'maker page too large' : 'maker site did not answer in time' }); }
