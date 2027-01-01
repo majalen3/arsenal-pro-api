@@ -426,7 +426,7 @@ FB.mount(app, { pool, wrap, hit, limited, bad, body, secret: () => PEPPER || 'ar
 // ---- ball spec lookup on the maker's own site (allowlisted hosts only; see lib/specfetch.js). Proposal only: the app
 // shows every field with its source and the user confirms before anything is saved. Missing fields are simply absent.
 // Cache key version: bumped with the t123u search fallback so misses saved by the old lookup are not served again.
-const CK = 'v3:';   // v3: chain result (per-field source type, archived/USBC/secondary steps)
+const CK = 'v4:';   // v4: chain also runs when discovery returns candidates; Bowlidex secondary; archive-page discovery
 const LOOKUP_TTL = { found: 30 * 86400e3, other: 86400e3 };
 async function cacheGet(key) {
   if (!dbReady) return null;
@@ -449,7 +449,14 @@ async function fetchSpecPage(url, brand) {
 }
 // Legal source chain (lib/specchain.js): maker page → archived maker page → USBC list → public secondary, per-field source, nothing overwritten.
 async function withChain(out, brandName, name, makerUrls) {
-  if (!out || out.status === 'candidates') return out;
+  if (!out) return out;
+  if (out.status === 'candidates') {
+    // No exact maker page was confirmed, but the chain can still pull the data in (archived maker copy, USBC, secondary).
+    // Only a chain result with real fields replaces the pick-list; otherwise the candidates stand, with the chain attached.
+    const chained = await CH.runChain({ brand: brandName, name, maker: { status: 'not-found' }, makerUrls });
+    if (chained.status === 'found') return Object.assign(chained, { candidates: out.candidates, brand: chained.brand || out.brand });
+    return Object.assign({}, out, { chain: chained.chain, usbc: chained.usbc });
+  }
   const chained = await CH.runChain({ brand: brandName, name, maker: out, makerUrls });
   if (out.searchUrl) chained.searchUrl = out.searchUrl;
   if (out.brand && !chained.brand) chained.brand = out.brand;
@@ -494,7 +501,10 @@ app.get('/api/spec-lookup', async (req, res) => {
       }
       const su = SF.searchUrlFor(brand, name); if (su && out.status !== 'found') out.searchUrl = su;
     } else out = { status: 'candidates', brand: brand.key, candidates: cands.map(({ url: u, label, score }) => ({ url: u, label, score: Math.round(score * 100) / 100 })) };
-    if (out.status !== 'candidates') out = await withChain(out, brandQ, name, cands.slice(0, 1).map((c) => c.url));
+    // Archive-check only an address that is meant to be this ball (the guessed template, or a confirmed top match);
+    // an ambiguous candidate is a different ball and its archived copy must never lend numbers.
+    const makerUrls = cands.length && (cands[0].template || out.status !== 'candidates') ? [cands[0].url] : [];
+    out = await withChain(out, brandQ, name, makerUrls);
     if (out.status === 'found' || out.status === 'not-found' || out.status === 'candidates' || out.status === 'usbc-only') await cachePut(key, out);
     return send(out);
   } catch (e) { console.error('spec-lookup', e.message); return res.status(502).json({ status: 'error', error: 'lookup failed', why: e.code === 'TOO_LARGE' ? 'maker page too large' : 'maker site did not answer in time' }); }

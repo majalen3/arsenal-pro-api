@@ -88,3 +88,20 @@ test('zero invented values: every returned value appears in a source page', asyn
   for (const [k, f] of Object.entries(r.fields)) assert.ok(text.includes(f.raw), `${k} raw "${f.raw}" not in source`);
   for (const w of Object.values(r.weights)) for (const n of Object.values(w)) assert.ok(text.includes(String(n).replace(/0+$/, '')) || text.includes(n.toFixed(3)) || text.includes(n.toFixed(2)), `${n} not in source`);
 });
+
+test('Bowlidex secondary fills RG/diff when the maker page is gone, typed secondary with attribution', async () => {
+  const page = '<title>Storm Hy-Road Pearl | The Bowlidex</title><h1>Storm Hy-Road Pearl</h1>' +
+    '<dl><dt>Cover</dt><dd>R2S Pearl</dd><dt>Factory finish</dt><dd>1500-grit Polish</dd>' +
+    '<dt>Core (15 lb)</dt><dd>Inverted Fe\u00b2 Technology</dd></dl>' +
+    '<table><thead><tr><th></th><th>R.G. / Differential / Bias</th></tr></thead><tbody>' +
+    '<tr><td>16 lb</td><td>2.520</td><td>0.058</td><td>0.000</td></tr>' +
+    '<tr><td>15 lb</td><td>2.570</td><td>0.046</td><td>0.000</td></tr></tbody></table>' +
+    '<p>Release date</p><p>July 16, 2013</p>';
+  const r = await CH.runChain({ brand: 'Storm', name: 'Hy-Road Pearl', maker: { status: 'not-found' },
+    deps: deps({ 'https://bowlidex.com/balls/storm/hy-road-pearl': page }, { noArchive: true }) });
+  assert.equal(r.status, 'found'); assert.equal(r.chain[3].outcome, 'found');
+  assert.deepEqual(r.weights[15], { rg: 2.57, diff: 0.046 }); assert.equal(r.weightsSrc.type, 'secondary');
+  assert.match(r.weightsSrc.attribution, /Bowlidex.*not the maker/);
+  assert.equal(r.fields.coverstock.v, 'R2S Pearl'); assert.equal(r.fields.coverstock.src.type, 'secondary');
+  assert.equal(r.fields.releaseDate.v, '2013-07-16');
+});
