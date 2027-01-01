@@ -105,3 +105,24 @@ test('Bowlidex secondary fills RG/diff when the maker page is gone, typed second
   assert.equal(r.fields.coverstock.v, 'R2S Pearl'); assert.equal(r.fields.coverstock.src.type, 'secondary');
   assert.equal(r.fields.releaseDate.v, '2013-07-16');
 });
+
+test('fallback row fills a ball no live source prints, typed secondary with attribution', async () => {
+  const r = await CH.runChain({ brand: 'Storm', name: 'Lights Out', maker: { status: 'not-found' }, deps: deps({ 'https://en.wikipedia.org/w/api.php': '{"query":{"search":[]}}' }, { noArchive: true }) });
+  assert.equal(r.status, 'found');
+  assert.equal(r.weights[15].rg, 2.55); assert.equal(r.weights[15].diff, 0.038);
+  assert.equal(r.fields.core.v, 'Turbine'); assert.equal(r.fields.core.src.type, 'secondary');
+  assert.match(r.fields.core.src.attribution, /verified catalog row/);
+  assert.equal(r.chain[3].outcome, 'found');
+});
+test('archive step keeps time in reserve so secondary is not starved', async () => {
+  const orig = 'https://radicalbowling.com/products/balls/retired/rack-attack-solid';
+  const r = await CH.runChain({ brand: 'Radical', name: 'Rack Attack Solid', maker: { status: 'not-found', tried: orig }, makerUrls: [orig],
+    deps: deps({ 'https://en.wikipedia.org/w/api.php': '{"query":{"search":[]}}' }, { deadline: Date.now() + 8000 }) });
+  assert.equal(r.chain[1].outcome, 'out-of-time');
+  assert.equal(r.status, 'found'); assert.equal(r.weights[15].rg, 2.542);
+});
+test('parser: a core printed as just Symmetric is symmetry, not a core name; RG MIN / RG DIFF labels parse', () => {
+  const p = P.parseSpecPage('<title>Rack Attack Solid</title><p>CORE</p><p>Symmetric</p><p>RG MIN</p><p>2.542</p><p>RG DIFF</p><p>0.024</p><p>FINISH</p><p>500 &amp; 4,000 Siaair Micro Pad</p>');
+  assert.equal(p.fields.core, undefined); assert.equal(p.fields.symmetry.v, 'Symmetric');
+  assert.equal(p.fields.rg.v, 2.542); assert.equal(p.fields.diff.v, 0.024);
+});
