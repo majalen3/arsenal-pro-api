@@ -80,8 +80,8 @@ test('growth batch 1: 18 partial rows completed, per-field sources travel', () =
     ? Object.values(r.weights || {}).some((w) => w[f] != null) || (r.fields || {})[f] != null
     : (r.fields || {})[f] != null && (r.fields || {})[f] !== '';
   const complete = SEED.rows.filter((r) => CORE.every((f) => has(r, f)));
-  assert.equal(SEED.rows.length, 169);
-  assert.equal(complete.length, 107, '89 before batch 1, 107 after');
+  assert.equal(SEED.rows.length, 180);
+  assert.equal(complete.length, 126, '107 after batch 1, 126 after batch 2 (8 fills + 11 new)');
   const hb = BDB.toResponse(BDB.lookupSeed('900 Global', 'Honey Badger'), '900 Global');
   assert.equal(hb.weights['15'].rg, 2.57);
   assert.equal(hb.weights['15'].diff, 0.041);
@@ -94,4 +94,13 @@ test('growth batch 1: 18 partial rows completed, per-field sources travel', () =
     for (const fs of Object.values(r.fieldSources || {})) assert.equal(BDB.isBanned(fs.sourceUrl), false, `${r.name} field source`);
     if (r.weightsSource) assert.equal(BDB.isBanned(r.weightsSource.sourceUrl), false, `${r.name} weights source`);
   }
+});
+
+test('growth batch 2: new tester balls answer from own database', () => {
+  const ion = BDB.toResponse(BDB.lookupSeed('Storm', 'Ion Max'), 'Storm');
+  assert.equal(ion.weights['15'].rg, 2.47);
+  assert.equal(ion.weights['15'].diff, 0.055);
+  const bl = BDB.toResponse(BDB.lookupSeed('Hammer', 'Blacklist'), 'Hammer');
+  assert.equal(bl.fields.symmetry.v, 'Symmetric');
+  assert.match(bl.fields.symmetry.src.attribution, /symmetrical core/);
 });

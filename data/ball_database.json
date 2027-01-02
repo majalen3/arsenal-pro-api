@@ -209,7 +209,8 @@
     "coverType": "Pearl Reactive",
     "finish": "500, 1000, 2000 Siaair / Crown Factory Compound",
     "core": "Fury",
-    "releaseDate": "2026-07-16"
+    "releaseDate": "2026-07-16",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -220,7 +221,18 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/fury-orange-red",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "attribution": "DERIVED: Brunswick manufacturer page Core Numbers table for Fury core prints RG/DIFF rows only (15 lb 2.524/0.038), no ASY/intDiff row; Brunswick-family maker pages print an ASY row for asymmetric cores (e.g. Mesmerize ASY 0.017). Second sighting: sibling Fury Red Blue Black maker page, same Fury core, identical RG/DIFF-only table https://brunswickbowling.com/products/balls/current/fury-red-blue-black",
+     "sourceUrl": "https://brunswickbowling.com/products/balls/current/fury-orange-red",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   },
+   "derived": [
+    "symmetry"
+   ]
   },
   {
    "brand": "Brunswick",
@@ -230,7 +242,8 @@
     "coverType": "Pearl Reactive",
     "finish": "500, 1000, 2000 Siaair / Crown Factory Compound",
     "core": "Fury",
-    "releaseDate": "2026-07-16"
+    "releaseDate": "2026-07-16",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -241,7 +254,18 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/fury-pink-ice-silver",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "attribution": "DERIVED: Brunswick manufacturer page Core Numbers table for Fury core prints RG/DIFF rows only (15 lb 2.524/0.038), no ASY/intDiff row; Brunswick-family maker pages print an ASY row for asymmetric cores. Second sighting: sibling Fury Orange Red maker page, same Fury core, identical RG/DIFF-only table https://brunswickbowling.com/products/balls/current/fury-orange-red",
+     "sourceUrl": "https://brunswickbowling.com/products/balls/current/fury-pink-ice-silver",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   },
+   "derived": [
+    "symmetry"
+   ]
   },
   {
    "brand": "Brunswick",
@@ -251,7 +275,8 @@
     "coverType": "Hybrid Reactive",
     "finish": "500, 1000, 2000 Siaair / Crown Factory Compound",
     "core": "Fury",
-    "releaseDate": "2026-07-16"
+    "releaseDate": "2026-07-16",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -262,7 +287,18 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/fury-red-blue-black",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "attribution": "DERIVED: Brunswick manufacturer page Core Numbers table for Fury core prints RG/DIFF rows only (16 lb 2.533/0.033, 15 lb 2.524/0.038), no ASY/intDiff row; Brunswick-family maker pages print an ASY row for asymmetric cores. Second sighting: sibling Fury Emerald Black maker page, same Fury core, identical RG/DIFF-only table https://brunswickbowling.com/products/balls/current/fury-emerald-black",
+     "sourceUrl": "https://brunswickbowling.com/products/balls/current/fury-red-blue-black",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   },
+   "derived": [
+    "symmetry"
+   ]
   },
   {
    "brand": "Brunswick",
@@ -418,7 +454,8 @@
     "coverType": "Solid Reactive",
     "finish": "500, 1000, 1500 Siaair / Crown Factory Compound",
     "core": "Vintage Light Bulb",
-    "releaseDate": "2026-10-22"
+    "releaseDate": "2026-10-22",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -429,7 +466,18 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/purple-rhino-pro",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "attribution": "DERIVED: Brunswick manufacturer page for Vintage Light Bulb core prints RG/DIFF only (15 lb 2.568/0.032 per seed read of same maker page), no ASY/intDiff row; Brunswick-family maker pages print an ASY row for asymmetric cores. Second sighting: Brunswick Ivory Rhino Pro maker page, same Vintage Light Bulb core, same 15 lb 2.568/0.032, RG/DIFF only https://brunswickbowling.com/products/balls/retired/ivory-rhino-pro",
+     "sourceUrl": "https://brunswickbowling.com/products/balls/current/purple-rhino-pro",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   },
+   "derived": [
+    "symmetry"
+   ]
   },
   {
    "brand": "Brunswick",
@@ -888,7 +936,8 @@
     "coverType": "Hybrid Reactive",
     "finish": "500, 1000, 1500 Siaair / Crown Factory Compound",
     "core": "Alert",
-    "releaseDate": "2026-08-13"
+    "releaseDate": "2026-08-13",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -899,7 +948,18 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/warning-alert",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "attribution": "DERIVED: Brunswick manufacturer page for Alert core prints RG/DIFF only (15 lb 2.478/0.037 per seed read of same maker page), no ASY/intDiff row; Brunswick-family maker pages print an ASY row for asymmetric cores. Second sighting: Brunswick Alert maker page, same Alert core, same 15 lb 2.478/0.037, RG/DIFF only https://brunswickbowling.com/products/balls/current/alert",
+     "sourceUrl": "https://brunswickbowling.com/products/balls/current/warning-alert",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   },
+   "derived": [
+    "symmetry"
+   ]
   },
   {
    "brand": "Brunswick",
@@ -996,7 +1056,8 @@
     "finish": "500, 1000, 3000 Siaair Micro Pad",
     "core": "Larceny",
     "condition": "Medium-Light",
-    "releaseDate": "2026-10-22"
+    "releaseDate": "2026-10-22",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -1009,8 +1070,17 @@
    "checked": "2026-11-02",
    "specStatus": "maker",
    "derived": [
-    "condition"
-   ]
+    "condition",
+    "symmetry"
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "attribution": "DERIVED: DV8 manufacturer page Core Numbers table for Larceny core verified directly: RG and DIFF rows only (16 lb 2.483/0.025, 15 lb 2.471/0.028, 14 lb 2.488/0.028, 13 lb 2.558/0.030, 12 lb 2.579/0.030), no ASY row; DV8 maker pages print an ASY row for asymmetric cores (e.g. Heckler ASY 0.010 at 15 lb). No second same-core maker sighting found; derivation rests on the maker table format.",
+     "sourceUrl": "https://dv8bowling.com/products/balls/current/smooth-criminal",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Ebonite",
@@ -1082,7 +1152,8 @@
     "finish": "500, 1000, 1500 Siaair / Factory Compound",
     "core": "Turbo",
     "condition": "Medium-Light",
-    "releaseDate": "2026-09-17"
+    "releaseDate": "2026-09-17",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -1095,8 +1166,17 @@
    "checked": "2026-11-02",
    "specStatus": "maker",
    "derived": [
-    "condition"
-   ]
+    "condition",
+    "symmetry"
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "attribution": "DERIVED: Ebonite manufacturer page Core Numbers table for Turbo core prints RG/DIFF only (16 lb 2.527/0.035, 15 lb 2.517/0.040, 14 lb 2.554/0.040, 13 lb 2.574/0.040, 12 lb 2.597/0.040), no ASY row. Second sighting: Ebonite Turbo X Pearl info sheet PDF, same Turbo core, RG/DIFF only https://cdn.shopify.com/s/files/1/0609/8790/0156/files/Turbo_X_Pearl_Info_Sheet_0726-11.pdf?v=1784560866",
+     "sourceUrl": "https://ebonite.com/products/turbo-x-pearl",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Epic",
@@ -1739,7 +1819,8 @@
     "finish": "500, 1000, 1500 Siaair / Factory Compound",
     "core": "Stacked LED",
     "condition": "Medium",
-    "releaseDate": "2026-11-19"
+    "releaseDate": "2026-11-19",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -1753,7 +1834,15 @@
    "specStatus": "maker",
    "derived": [
     "condition"
-   ]
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "attribution": "EXPLICIT: Hammer manufacturer page text states 'The Hammer Blacklist features a new stacked LED symmetrical core' and 'The Blacklist features the Stacked LED symmetrical core'; maker RG/DIFF table (15 lb 2.545/0.047) has no ASY row, corroborating.",
+     "sourceUrl": "https://hammerbowling.com/products/blacklist",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Hammer",
@@ -3942,6 +4031,420 @@
     "symmetry",
     "condition"
    ]
+  },
+  {
+   "brand": "Storm",
+   "name": "Ion Max",
+   "fields": {
+    "condition": "Heavy",
+    "core": "Element Max A.I.",
+    "coverType": "Solid",
+    "coverstock": "NRG Solid",
+    "finish": "2000 Grit",
+    "releaseDate": "2024-09-20",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "15": {
+     "diff": 0.055,
+     "intDiff": 0.014,
+     "rg": 2.47
+    }
+   },
+   "sourceUrl": "https://www.stormbowling.com/storm-ion-max-bowling-ball",
+   "attribution": "Storm manufacturer product page (Element Max A.I. Core, NRG Solid coverstock, heavy-oil asymmetric) plus Storm manufacturer products list entry for Ion Max: Finish 2000 Grit, Symmetry Asymmetrical, Weight 15, RG 2.47, Differential 0.055, PSA 0.014, Release Date 09/20/24 https://www.stormbowling.com/products/equipment/bowling-balls/?filter[custom4][0]=High&filter[custom4][1]=Low&per_page=24&sort_by=1 ; coverType/condition derived from maker wording",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Hammer",
+   "name": "Effect",
+   "fields": {
+    "condition": "Medium-Heavy",
+    "core": "Huntsman",
+    "coverType": "Pearl Reactive",
+    "coverstock": "HK22 - Cohesion Pearl",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "releaseDate": "2024-03-21",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.041,
+     "intDiff": 0.014,
+     "rg": 2.593
+    },
+    "13": {
+     "diff": 0.041,
+     "intDiff": 0.014,
+     "rg": 2.597
+    },
+    "14": {
+     "diff": 0.05,
+     "intDiff": 0.016,
+     "rg": 2.495
+    },
+    "15": {
+     "diff": 0.05,
+     "intDiff": 0.017,
+     "rg": 2.47
+    },
+    "16": {
+     "diff": 0.043,
+     "intDiff": 0.015,
+     "rg": 2.483
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/hammer-effect",
+   "attribution": "Hammer manufacturer product page, verified directly: Huntsman core, HK22 - Cohesion Pearl, Pearl Reactive, finish, Medium to heavy oil, Release Date March 21 2024, full RG/DIFF/ASY table; symmetry from maker ASY values",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Hammer",
+   "name": "Special Effect",
+   "fields": {
+    "condition": "Medium-Heavy",
+    "core": "Huntsman",
+    "coverType": "Solid Reactive",
+    "coverstock": "HK22 - Cohesion Solid",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "releaseDate": "2025-03-20",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.041,
+     "intDiff": 0.014,
+     "rg": 2.593
+    },
+    "13": {
+     "diff": 0.041,
+     "intDiff": 0.014,
+     "rg": 2.597
+    },
+    "14": {
+     "diff": 0.05,
+     "intDiff": 0.016,
+     "rg": 2.495
+    },
+    "15": {
+     "diff": 0.05,
+     "intDiff": 0.017,
+     "rg": 2.47
+    },
+    "16": {
+     "diff": 0.043,
+     "intDiff": 0.015,
+     "rg": 2.483
+    }
+   },
+   "sourceUrl": "https://hammerbowling.com/products/hammer-special-effect",
+   "attribution": "Hammer manufacturer product page, verified directly: Huntsman core, HK22 - Cohesion Solid, Solid Reactive, finish, Medium to heavy oil, Release Date March 20 2025, full RG/DIFF/ASY table; symmetry from maker ASY values",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Mesmerize",
+   "fields": {
+    "core": "Tri-Elliptic",
+    "coverType": "Solid Reactive",
+    "coverstock": "HK22C - EVO Solid",
+    "finish": "500, 1500 Siaair Micro Pad",
+    "releaseDate": "2024-08-15",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.041,
+     "intDiff": 0.014,
+     "rg": 2.593
+    },
+    "13": {
+     "diff": 0.041,
+     "intDiff": 0.014,
+     "rg": 2.597
+    },
+    "14": {
+     "diff": 0.056,
+     "intDiff": 0.016,
+     "rg": 2.533
+    },
+    "15": {
+     "diff": 0.056,
+     "intDiff": 0.017,
+     "rg": 2.51
+    },
+    "16": {
+     "diff": 0.048,
+     "intDiff": 0.014,
+     "rg": 2.521
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/retired/mesmerize",
+   "attribution": "Brunswick manufacturer product page, verified directly: Tri-Elliptic core, HK22C - EVO Solid, Solid Reactive, finish, Release Date August 15 2024, Core Numbers RG/DIFF/ASY table; symmetry from maker ASY/intermediate differential",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Ethos",
+   "fields": {
+    "core": "Ethos",
+    "coverType": "Pearl Reactive",
+    "coverstock": "HK22 - SH 4.0 Pearl",
+    "finish": "500, 1000, 1500 Siaair / Crown Factory Compound",
+    "releaseDate": "2023-10-19",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.045,
+     "rg": 2.577
+    },
+    "13": {
+     "diff": 0.047,
+     "rg": 2.51
+    },
+    "14": {
+     "diff": 0.053,
+     "rg": 2.505
+    },
+    "15": {
+     "diff": 0.053,
+     "rg": 2.481
+    },
+    "16": {
+     "diff": 0.046,
+     "rg": 2.495
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/retired/ethos",
+   "attribution": "Brunswick manufacturer product page, verified directly: Ethos core, HK22 - SH 4.0 Pearl, Pearl Reactive, finish, Release Date October 19 2023, Core Numbers RG/DIFF table; symmetry DERIVED from RG/DIFF-only maker table (no ASY row, unlike asymmetric Brunswick pages)",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Brunswick",
+   "name": "Ethos Hybrid",
+   "fields": {
+    "core": "Ethos",
+    "coverType": "Hybrid Reactive",
+    "coverstock": "HK22C - SH 4.0 Hybrid",
+    "finish": "500, 2000 Siaair Micro Pad",
+    "releaseDate": "2024-10-24",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.042,
+     "rg": 2.605
+    },
+    "13": {
+     "diff": 0.042,
+     "rg": 2.582
+    },
+    "14": {
+     "diff": 0.053,
+     "rg": 2.505
+    },
+    "15": {
+     "diff": 0.053,
+     "rg": 2.481
+    },
+    "16": {
+     "diff": 0.046,
+     "rg": 2.495
+    }
+   },
+   "sourceUrl": "https://brunswickbowling.com/products/balls/retired/ethos-hybrid",
+   "attribution": "Brunswick manufacturer product page, verified directly: Ethos core, HK22C - SH 4.0 Hybrid, Hybrid Reactive, finish, Release Date October 24 2024, Core Numbers RG/DIFF table; symmetry DERIVED from RG/DIFF-only maker table (no ASY row)",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "DV8",
+   "name": "Trouble Maker",
+   "fields": {
+    "condition": "Medium-Heavy",
+    "core": "Dualistic",
+    "coverType": "Hybrid",
+    "coverstock": "Inciter Max Continuation",
+    "finish": "500, 2000 Siaair Micro Pad",
+    "releaseDate": "2023-04-20",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.043,
+     "rg": 2.599
+    },
+    "13": {
+     "diff": 0.043,
+     "rg": 2.577
+    },
+    "14": {
+     "diff": 0.043,
+     "rg": 2.52
+    },
+    "15": {
+     "diff": 0.045,
+     "rg": 2.496
+    },
+    "16": {
+     "diff": 0.037,
+     "rg": 2.514
+    }
+   },
+   "sourceUrl": "https://dv8bowling.com/products/balls/retired/trouble-maker",
+   "attribution": "DV8 manufacturer product page verified directly for core/coverstock/cover type/finish/lane condition/release date (page prints no core-number table). Per-weight RG/diff/bias from Bowlidex https://bowlidex.com/balls/dv8/trouble-maker (15 lb 2.496/0.045/0.000), corroborated by DV8 maker pages for same Dualistic core in Trouble Maker Pearl and Trouble Maker Solid with identical numbers. Symmetry EXPLICIT: DV8 Heckler maker page calls it the 'proven symmetric Trouble Maker series' https://dv8bowling.com/products/balls/retired/heckler",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "DV8",
+   "name": "Trouble Maker Pearl",
+   "fields": {
+    "condition": "Medium",
+    "core": "Dualistic",
+    "coverType": "Pearl Reactive",
+    "coverstock": "HK22 - Inciter Xtreme",
+    "finish": "500, 1000, 1500 Siaair / Factory Compound",
+    "releaseDate": "2024-01-25",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.043,
+     "rg": 2.599
+    },
+    "13": {
+     "diff": 0.043,
+     "rg": 2.577
+    },
+    "14": {
+     "diff": 0.043,
+     "rg": 2.52
+    },
+    "15": {
+     "diff": 0.045,
+     "rg": 2.496
+    },
+    "16": {
+     "diff": 0.037,
+     "rg": 2.514
+    }
+   },
+   "sourceUrl": "https://dv8bowling.com/products/balls/retired/trouble-maker-pearl",
+   "attribution": "DV8 manufacturer product page, verified directly: Dualistic core, HK22 - Inciter Xtreme, Pearl Reactive, finish, Medium oil, Release Date January 25 2024, Core Numbers RG/DIFF table (no ASY row). Symmetry EXPLICIT via DV8 Heckler maker page 'proven symmetric Trouble Maker series' https://dv8bowling.com/products/balls/retired/heckler",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "DV8",
+   "name": "Heckler",
+   "fields": {
+    "condition": "Medium-Heavy",
+    "core": "Unholy",
+    "coverType": "Solid Reactive",
+    "coverstock": "HK22C - Maximum Havoc",
+    "finish": "500, 2000 Siaair Micro Pad",
+    "releaseDate": "2024-11-21",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.045,
+     "intDiff": 0.01,
+     "rg": 2.602
+    },
+    "13": {
+     "diff": 0.045,
+     "intDiff": 0.01,
+     "rg": 2.58
+    },
+    "14": {
+     "diff": 0.049,
+     "intDiff": 0.01,
+     "rg": 2.526
+    },
+    "15": {
+     "diff": 0.051,
+     "intDiff": 0.01,
+     "rg": 2.504
+    },
+    "16": {
+     "diff": 0.043,
+     "intDiff": 0.009,
+     "rg": 2.518
+    }
+   },
+   "sourceUrl": "https://dv8bowling.com/products/balls/retired/heckler",
+   "attribution": "DV8 manufacturer product page, verified directly: Unholy asymmetric core (explicit in maker text), HK22C - Maximum Havoc, Solid Reactive, finish, Medium to heavy oil, Release Date November 21 2024, Core Numbers RG/DIFF/ASY table",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Motiv",
+   "name": "Pride Dynasty",
+   "fields": {
+    "condition": "Medium",
+    "core": "Dominion",
+    "coverType": "Solid Reactive",
+    "coverstock": "Leverage MFS Solid Reactive",
+    "finish": "2000 Grit LSS",
+    "symmetry": "Asymmetric"
+   },
+   "weights": {
+    "15": {
+     "diff": 0.042,
+     "intDiff": 0.01,
+     "rg": 2.5
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/retired-balls/pride-dynasty.html",
+   "attribution": "Motiv manufacturer product page verified directly: Dominion Asymmetric weight block, Leverage MFS Solid Reactive cover, 2000 Grit LSS finish, medium oil. 15 lb core stats (RG 2.50, DIFF .042, INT DIFF .010) from Motiv manufacturer ball-comparison page https://www.motivbowling.com/ball-comparison.html?ball=765803632591732916 , corroborated by Motiv Pride Liberty maker page stating Dominion core 2.50 RG / .042 differential / .010 asymmetry. No releaseDate: Motiv maker pages do not print one; left missing rather than invented.",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
+  },
+  {
+   "brand": "Motiv",
+   "name": "Supra GT",
+   "fields": {
+    "condition": "Light",
+    "core": "Quadfire V2",
+    "coverType": "Pearl Reactive",
+    "coverstock": "Propulsion XRT Pearl Reactive",
+    "finish": "5500 Grit LSP",
+    "symmetry": "Symmetric"
+   },
+   "weights": {
+    "12": {
+     "diff": 0.04,
+     "rg": 2.64
+    },
+    "13": {
+     "diff": 0.04,
+     "rg": 2.61
+    },
+    "14": {
+     "diff": 0.04,
+     "rg": 2.59
+    },
+    "15": {
+     "diff": 0.04,
+     "rg": 2.57
+    },
+    "16": {
+     "diff": 0.04,
+     "rg": 2.56
+    }
+   },
+   "sourceUrl": "https://www.motivbowling.com/products/balls/retired-balls/supra-gt.html",
+   "attribution": "Motiv manufacturer product page verified directly: Quadfire V2 core, Propulsion XRT Pearl Reactive cover, 5500 Grit LSP finish, light oil. Per-weight RG/DIFF from Motiv manufacturer Supra GT flip card https://www.motivbowling.com/userfiles/filemanager/o6uws1vg1c8rqmg27z3w (15 lb 2.57/.040, MB diff blank). Symmetry: Motiv Supra Rally maker page lists same core as 'Quadfire V2 Symmetric'. No releaseDate: Motiv maker pages do not print one; left missing rather than invented.",
+   "checked": "2027-01-01",
+   "specStatus": "maker"
   }
  ]
 }
