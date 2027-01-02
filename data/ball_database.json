@@ -1,5 +1,5 @@
 {
- "note": "PinWraith own ball database seed. Rows from manufacturer pages / archived manufacturer pages read 2026-11-02..11 (web repo tools/catalog/maker_rows.json, identical to js/data/spec_catalog.js SPEC_ROWS) plus verified fallback rows checked 2026-12-30..2027-01-01. Every row carries sourceUrl and attribution; a field the source does not print is absent, never invented. Never bowlingballvideos, bowwwl, bowlingball.com or BowlingThisMonth.",
+ "note": "PinWraith own ball database seed. Rows from manufacturer pages / archived manufacturer pages read 2026-11-02..11 (web repo tools/catalog/maker_rows.json, identical to js/data/spec_catalog.js SPEC_ROWS) plus verified fallback rows checked 2026-12-30..2027-01-01. Every row carries sourceUrl and attribution; a field the source does not print is absent, never invented. Never bowlingballvideos, bowwwl, bowlingball.com or BowlingThisMonth. Growth batch 1 (2027-01-01): 18 partial rows completed from maker/Bowlidex/USBC sources; per-field sources in fieldSources/weightsSource where they differ from the row source.",
  "generated": "2027-01-01",
  "rows": [
   {
@@ -13,7 +13,23 @@
     "symmetry": "Asymmetric",
     "condition": "Medium"
    },
-   "weights": {},
+   "weights": {
+    "16": {
+     "rg": 2.52,
+     "diff": 0.054,
+     "intDiff": 0.011
+    },
+    "15": {
+     "rg": 2.57,
+     "diff": 0.041,
+     "intDiff": 0.008
+    },
+    "14": {
+     "rg": 2.64,
+     "diff": 0.02,
+     "intDiff": 0.003
+    }
+   },
    "sourceUrl": "https://web.archive.org/web/20200930193017/https://www.900global.com/honey-badger/",
    "attribution": "Archived copy of 900 Global manufacturer page",
    "checked": "2026-11-11",
@@ -23,7 +39,13 @@
     "coverType",
     "symmetry",
     "condition"
-   ]
+   ],
+   "weightsSource": {
+    "sourceUrl": "https://bowlidex.com/balls/900-global/honey-badger",
+    "attribution": "Bowlidex Honey Badger per-weight RG/diff/bias table (checked 2027-01-01); 15 lb 2.57/0.041 corroborated by USBC bowl.com BJI 34th Annual Ball Guide Jan 2018",
+    "checked": "2027-01-01",
+    "type": "secondary"
+   }
   },
   {
    "brand": "900 Global",
@@ -135,7 +157,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/butterflies",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -175,7 +198,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/flaming-skull",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -252,7 +276,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/hearts",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -266,7 +291,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/lizard-eye",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -281,7 +307,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/paint-splatter",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -417,7 +444,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/retro-flowers",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -427,7 +455,8 @@
     "coverType": "Pearl Reactive",
     "finish": "500 Siaair / Crown Factory Compound / Crown Factory Polish",
     "core": "Light Bulb",
-    "releaseDate": "2026-04-16"
+    "releaseDate": "2026-04-16",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -438,7 +467,15 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/rhino-blue-cadet-grey-silver",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://bowlidex.com/",
+     "attribution": "Symmetric: Bowlidex lists the Light Bulb core as 'symmetric' (index and Rhino Red/Black/Gold page, checked 2027-01-01); Brunswick lists this ball's core as 'Light Bulb' and does not state symmetry on the maker page",
+     "checked": "2027-01-01",
+     "type": "secondary"
+    }
+   }
   },
   {
    "brand": "Brunswick",
@@ -447,7 +484,8 @@
     "coverstock": "R-16",
     "coverType": "Pearl Reactive",
     "finish": "500 Siaair / Crown Factory Compound / Crown Factory Polish",
-    "core": "Light Bulb"
+    "core": "Light Bulb",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -458,7 +496,15 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/retired/rhino-cobalt-aqua-teal-pearl",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://bowlidex.com/balls/brunswick/rhino-cobalt-aqua-teal",
+     "attribution": "Symmetric: Bowlidex lists Rhino (Cobalt / Aqua / Teal) with core 'Light Bulb symmetric' (checked 2027-01-01); Brunswick lists the core as 'Light Bulb'",
+     "checked": "2027-01-01",
+     "type": "secondary"
+    }
+   }
   },
   {
    "brand": "Brunswick",
@@ -467,7 +513,8 @@
     "coverstock": "R-16",
     "coverType": "Solid Reactive",
     "finish": "500, 1500, 3000 Micro Pad",
-    "core": "Light Bulb"
+    "core": "Light Bulb",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -478,7 +525,15 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/rhino-purple-black",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://bowlidex.com/",
+     "attribution": "Symmetric: Bowlidex lists the Light Bulb core as 'symmetric' (index and Rhino Red/Black/Gold page, checked 2027-01-01); Brunswick lists this ball's core as 'Light Bulb' and does not state symmetry on the maker page",
+     "checked": "2027-01-01",
+     "type": "secondary"
+    }
+   }
   },
   {
    "brand": "Brunswick",
@@ -488,7 +543,8 @@
     "coverType": "Pearl Reactive",
     "finish": "500 Siaair / Crown Factory Compound / Crown Factory Polish",
     "core": "Light Bulb",
-    "releaseDate": "2026-04-16"
+    "releaseDate": "2026-04-16",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -499,7 +555,15 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/rhino-purple-pink-berry",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://bowlidex.com/",
+     "attribution": "Symmetric: Bowlidex lists the Light Bulb core as 'symmetric' (index and Rhino Red/Black/Gold page, checked 2027-01-01); Brunswick lists this ball's core as 'Light Bulb' and does not state symmetry on the maker page",
+     "checked": "2027-01-01",
+     "type": "secondary"
+    }
+   }
   },
   {
    "brand": "Brunswick",
@@ -514,7 +578,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/sea-turtle",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -528,7 +593,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/shark",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -542,7 +608,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/smiley-face",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -556,7 +623,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/stars-and-stripes",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -597,7 +665,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/retired/sunflower",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -613,7 +682,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-scarlet-gold-black",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -628,7 +698,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tie-dye-burst",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -642,7 +713,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tiger",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -658,7 +730,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-berry-blast",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -674,7 +747,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-black-purple-silver",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -689,7 +763,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-caribbean-blue",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -704,7 +779,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-frozen-bliss",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -719,7 +795,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-night-sky",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -734,7 +811,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-ocean-reef",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -750,7 +828,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-peek-a-boo-berry",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -765,7 +844,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-scarlet-shadow",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -781,7 +861,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/tzone-wild-orchid",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -796,7 +877,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/unicorn",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -831,7 +913,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/white-ball",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Brunswick",
@@ -845,7 +928,8 @@
    "sourceUrl": "https://brunswickbowling.com/products/balls/current/world",
    "attribution": "Brunswick manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "DV8",
@@ -937,7 +1021,8 @@
     "finish": "500, 1500 Siaair Micro Pad",
     "core": "Big Time",
     "condition": "Medium-Heavy",
-    "releaseDate": "2026-11-19"
+    "releaseDate": "2026-11-19",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -951,7 +1036,15 @@
    "specStatus": "maker",
    "derived": [
     "condition"
-   ]
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://ebonite.com/products/big-time-special-edition",
+     "attribution": "Symmetric: Ebonite describes the Big Time Special Edition (Core: Big Time, 15 lb 2.508/0.054) as 'adding a symmetric pearl'; Go Time uses the same Big Time core with identical 15 lb numbers (checked 2027-01-01; Bowlidex Big Time SE page repeats the manufacturer text)",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Ebonite",
@@ -1022,7 +1115,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Epic",
@@ -1041,7 +1135,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Epic",
@@ -1060,7 +1155,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Epic",
@@ -1175,7 +1271,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Epic",
@@ -1194,7 +1291,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Epic",
@@ -1213,7 +1311,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Epic",
@@ -1352,7 +1451,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Epic",
@@ -1371,7 +1471,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Epic",
@@ -1390,7 +1491,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Epic",
@@ -1505,7 +1607,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Hammer",
@@ -1665,7 +1768,8 @@
    "sourceUrl": "https://hammerbowling.com/products/diamond-plate-viz-a-ball",
    "attribution": "Hammer manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Hammer",
@@ -1702,7 +1806,8 @@
     "finish": "500, 1500, 3000 Siaair Micro Pad",
     "core": "Raw Hammer",
     "condition": "Medium",
-    "releaseDate": "2026-05-14"
+    "releaseDate": "2026-05-14",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -1716,7 +1821,15 @@
    "specStatus": "maker",
    "derived": [
     "condition"
-   ]
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://hammerbowling.com/products/raw-hammer-black",
+     "attribution": "Symmetric: Hammer lists the Raw Hammer core as 'CORE TYPE Symmetric' (Raw Hammer Black and Raw Hammer Purple/Pink/Silver maker pages, checked 2027-01-01); this ball lists 'CORE Raw Hammer'",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Hammer",
@@ -1727,7 +1840,8 @@
     "finish": "500, 1000, 2000 Siaair / Factory Polish",
     "core": "Raw Hammer",
     "condition": "Medium-Light",
-    "releaseDate": "2024-05-16"
+    "releaseDate": "2024-05-16",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -1741,7 +1855,15 @@
    "specStatus": "maker",
    "derived": [
     "condition"
-   ]
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://hammerbowling.com/products/raw-hammer-black",
+     "attribution": "Symmetric: Hammer lists the Raw Hammer core as 'CORE TYPE Symmetric' (Raw Hammer Black and Raw Hammer Purple/Pink/Silver maker pages, checked 2027-01-01); this ball lists 'CORE Raw Hammer'",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Hammer",
@@ -1752,7 +1874,8 @@
     "finish": "500, 1000, 2000 Siaair / Factory Compound",
     "core": "Raw Hammer",
     "condition": "Medium-Light",
-    "releaseDate": "2024-05-16"
+    "releaseDate": "2024-05-16",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -1766,7 +1889,15 @@
    "specStatus": "maker",
    "derived": [
     "condition"
-   ]
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://hammerbowling.com/products/raw-hammer-black",
+     "attribution": "Symmetric: Hammer lists the Raw Hammer core as 'CORE TYPE Symmetric' (Raw Hammer Black and Raw Hammer Purple/Pink/Silver maker pages, checked 2027-01-01); this ball lists 'CORE Raw Hammer'",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Hammer",
@@ -1777,7 +1908,8 @@
     "finish": "500, 1000, 2000 Siaair / Factory Compound",
     "core": "Raw Hammer",
     "condition": "Medium-Light",
-    "releaseDate": "2023-05-25"
+    "releaseDate": "2023-05-25",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -1791,7 +1923,15 @@
    "specStatus": "maker",
    "derived": [
     "condition"
-   ]
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://hammerbowling.com/products/raw-hammer-black",
+     "attribution": "Symmetric: Hammer lists the Raw Hammer core as 'CORE TYPE Symmetric' (Raw Hammer Black and Raw Hammer Purple/Pink/Silver maker pages, checked 2027-01-01); this ball lists 'CORE Raw Hammer'",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Hammer",
@@ -1802,7 +1942,8 @@
     "finish": "500, 1000, 2000 Siaair / Factory Polish",
     "core": "Raw Hammer",
     "condition": "Medium-Light",
-    "releaseDate": "2026-05-14"
+    "releaseDate": "2026-05-14",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -1816,7 +1957,15 @@
    "specStatus": "maker",
    "derived": [
     "condition"
-   ]
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://hammerbowling.com/products/raw-hammer-black",
+     "attribution": "Symmetric: Hammer lists the Raw Hammer core as 'CORE TYPE Symmetric' (Raw Hammer Black and Raw Hammer Purple/Pink/Silver maker pages, checked 2027-01-01); this ball lists 'CORE Raw Hammer'",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Hammer",
@@ -1827,7 +1976,8 @@
     "finish": "500, 1000, 2000 Siaair / Factory Polish",
     "core": "Raw Hammer",
     "condition": "Medium-Light",
-    "releaseDate": "2025-03-20"
+    "releaseDate": "2025-03-20",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -1841,7 +1991,15 @@
    "specStatus": "maker",
    "derived": [
     "condition"
-   ]
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://hammerbowling.com/products/raw-hammer-black",
+     "attribution": "Symmetric: Hammer lists the Raw Hammer core as 'CORE TYPE Symmetric' (Raw Hammer Black and Raw Hammer Purple/Pink/Silver maker pages, checked 2027-01-01); this ball lists 'CORE Raw Hammer'",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Hammer",
@@ -1884,7 +2042,8 @@
    "sourceUrl": "https://hammerbowling.com/products/turbine-viz-a-ball",
    "attribution": "Hammer manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "Hammer",
@@ -1955,7 +2114,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "KR Strikeforce",
@@ -1970,7 +2130,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "KR Strikeforce",
@@ -1985,7 +2146,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "KR Strikeforce",
@@ -2000,7 +2162,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "KR Strikeforce",
@@ -2015,7 +2178,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "KR Strikeforce",
@@ -2030,7 +2194,8 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "note": "Plastic/polyester spare: maker source prints no RG/diff; absent by design, not a hunt (audited 2027-01-01)."
   },
   {
    "brand": "KR Strikeforce",
@@ -2302,7 +2467,8 @@
     "coverstock": "Leverage\u2122 HFS Reactive",
     "finish": "3000 Grit LSS",
     "core": "Predator\u2122 V2 Asymmetric",
-    "symmetry": "Asymmetric"
+    "symmetry": "Asymmetric",
+    "coverType": "Solid"
    },
    "weights": {
     "15": {
@@ -2314,7 +2480,15 @@
    "sourceUrl": "https://www.motivbowling.com/products/balls/heavy-oil/jackal-ghost-v2.html",
    "attribution": "Motiv manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "coverType": {
+     "sourceUrl": "https://www.motivbowling.com/products/balls/heavy-oil/jackal-ghost-v2.html",
+     "attribution": "Solid: Motiv maker page calls Jackal Ghost V2 'a versatile solid asym' (checked 2027-01-01)",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Motiv",
@@ -2347,7 +2521,8 @@
     "coverstock": "Turmoil MFS Solid Reactive",
     "finish": "4000 Grit LSS",
     "core": "Gear Symmetric",
-    "symmetry": "Symmetric"
+    "symmetry": "Symmetric",
+    "coverType": "Solid"
    },
    "weights": {
     "15": {
@@ -2358,7 +2533,15 @@
    "sourceUrl": "https://www.motivbowling.com/products/balls/light-medium-oil/venom-shock.html",
    "attribution": "Motiv manufacturer product page",
    "checked": "2026-11-10",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "coverType": {
+     "sourceUrl": "https://www.motivbowling.com/products/balls/light-medium-oil/venom-shock.html",
+     "attribution": "Solid: Motiv maker page lists 'Turmoil MFS Solid Reactive' / 'Medium Friction Solid' (checked 2027-01-01)",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "Radical",
@@ -2620,7 +2803,9 @@
     "coverstock": "Thrilled Solid Reactive",
     "coverType": "Solid",
     "core": "Hustle",
-    "condition": "Medium-Light"
+    "condition": "Medium-Light",
+    "finish": "1500-grit Polish",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -2637,7 +2822,21 @@
     "coverstock",
     "coverType",
     "condition"
-   ]
+   ],
+   "fieldSources": {
+    "finish": {
+     "sourceUrl": "https://bowlidex.com/balls/roto-grip/hustle-ink",
+     "attribution": "1500-grit Polish: Bowlidex Hustle INK factory finish (checked 2027-01-01); 1500 grit corroborated by USBC bowl.com BJI Ball Guide 'Box Finish: 1500 Grit'",
+     "checked": "2027-01-01",
+     "type": "secondary"
+    },
+    "symmetry": {
+     "sourceUrl": "https://bowlidex.com/balls/roto-grip/hustle-camo",
+     "attribution": "Symmetric: Bowlidex labels the Hustle core 'Hustle symmetric' and lists Hustle INK among balls with the same 15-lb Hustle core; INK page bias 0.000 at every weight (checked 2027-01-01)",
+     "checked": "2027-01-01",
+     "type": "secondary"
+    }
+   }
   },
   {
    "brand": "Roto Grip",
@@ -3372,7 +3571,8 @@
     "coverstock": "Reactor Solid Reactive",
     "coverType": "Solid",
     "finish": "1500-grit Polished",
-    "core": "Surge Core"
+    "core": "Surge Core",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -3386,7 +3586,15 @@
    "specStatus": "maker",
    "derived": [
     "coverType"
-   ]
+   ],
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://bowlidex.com/balls/storm/tropical-surge-gold-black",
+     "attribution": "Symmetric: Bowlidex labels the Surge core 'symmetric' (Tropical Surge Gold/Black and Purple/Gold pages, checked 2027-01-01); Storm tech data lists 'WEIGHT BLOCK: Surge Core' for Black/Blue/Pink",
+     "checked": "2027-01-01",
+     "type": "secondary"
+    }
+   }
   },
   {
    "brand": "Storm",
@@ -3518,7 +3726,8 @@
     "coverstock": "Polyester",
     "coverType": "Polyester",
     "finish": "Polished",
-    "core": "3 Piece Core"
+    "core": "3 Piece Core",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -3529,7 +3738,15 @@
    "sourceUrl": "https://www.swagbowling.com/product/swag-dragon-cotton-candy-poly-bowling-ball/",
    "attribution": "SWAG manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://www.swagbowling.com/product/swag-dragon-cotton-candy-poly-bowling-ball/",
+     "attribution": "Symmetric: SWAG maker page lists '3 Piece Core (Symmetric)' (checked 2027-01-01)",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "SWAG",
@@ -3538,7 +3755,8 @@
     "coverstock": "Polyester",
     "coverType": "Polyester",
     "finish": "Polished",
-    "core": "3 Piece Core"
+    "core": "3 Piece Core",
+    "symmetry": "Symmetric"
    },
    "weights": {
     "15": {
@@ -3549,7 +3767,15 @@
    "sourceUrl": "https://www.swagbowling.com/product/swag-dragon-midnight-poly-bowling-ball/",
    "attribution": "SWAG manufacturer product page",
    "checked": "2026-11-02",
-   "specStatus": "maker"
+   "specStatus": "maker",
+   "fieldSources": {
+    "symmetry": {
+     "sourceUrl": "https://www.swagbowling.com/product/swag-dragon-midnight-poly-bowling-ball/",
+     "attribution": "Symmetric: SWAG maker page lists '3 Piece Core (Symmetric)' (checked 2027-01-01)",
+     "checked": "2027-01-01",
+     "type": "maker"
+    }
+   }
   },
   {
    "brand": "SWAG",
