@@ -73,3 +73,25 @@ test('write-back row: chain result converts, banned or empty rejected', () => {
   const banned = { status: 'found', source: { url: 'https://bowwwl.com/x' }, fields: { core: { v: 'Y', src: { type: 'secondary', url: 'https://bowwwl.com/x' } } }, weights: {} };
   assert.equal(BDB.rowFromChain('Storm', 'X', banned), null);
 });
+
+test('growth batch 1: 18 partial rows completed, per-field sources travel', () => {
+  const CORE = ['rg', 'diff', 'coverstock', 'coverType', 'finish', 'core', 'symmetry'];
+  const has = (r, f) => (f === 'rg' || f === 'diff')
+    ? Object.values(r.weights || {}).some((w) => w[f] != null) || (r.fields || {})[f] != null
+    : (r.fields || {})[f] != null && (r.fields || {})[f] !== '';
+  const complete = SEED.rows.filter((r) => CORE.every((f) => has(r, f)));
+  assert.equal(SEED.rows.length, 169);
+  assert.equal(complete.length, 107, '89 before batch 1, 107 after');
+  const hb = BDB.toResponse(BDB.lookupSeed('900 Global', 'Honey Badger'), '900 Global');
+  assert.equal(hb.weights['15'].rg, 2.57);
+  assert.equal(hb.weights['15'].diff, 0.041);
+  assert.match(hb.weightsSrc.url, /bowlidex\.com/);
+  const raw = BDB.toResponse(BDB.lookupSeed('Hammer', 'Raw Hammer Black Grey'), 'Hammer');
+  assert.equal(raw.fields.symmetry.v, 'Symmetric');
+  assert.match(raw.fields.symmetry.src.url, /hammerbowling\.com/);
+  assert.match(raw.fields.symmetry.src.attribution, /CORE TYPE Symmetric/);
+  for (const r of SEED.rows) {
+    for (const fs of Object.values(r.fieldSources || {})) assert.equal(BDB.isBanned(fs.sourceUrl), false, `${r.name} field source`);
+    if (r.weightsSource) assert.equal(BDB.isBanned(r.weightsSource.sourceUrl), false, `${r.name} weights source`);
+  }
+});
